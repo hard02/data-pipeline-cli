@@ -42,7 +42,7 @@ Ensure you have Python 3.10+ installed.
 
 ```bash
 # Clone the repository
-git clone https://github.com/YourUsername/data-pipeline-cli.git
+git clone https://github.com/hard02/data-pipeline-cli.git
 cd data-pipeline-cli
 
 # Create a virtual environment and install dependencies
