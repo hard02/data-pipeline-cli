@@ -1,0 +1,94 @@
+# Sales Dataset Schema Definition
+# Used by: datapipeline validate sales.csv --schema configs/schema_definitions/sales_schema.yaml
+
+name: "sales_schema"
+version: "1.0.0"
+description: "Schema for the retail sales dataset"
+
+columns:
+  - name: "order_id"
+    dtype: "string"
+    nullable: false
+    unique: true
+    description: "Unique order identifier"
+    constraints:
+      - constraint_type: "pattern"
+        value: "^ORD-[0-9]{6}$"
+        message: "Must follow format ORD-XXXXXX"
+
+  - name: "customer_id"
+    dtype: "string"
+    nullable: false
+    unique: false
+    description: "Customer identifier"
+
+  - name: "product_id"
+    dtype: "string"
+    nullable: false
+    unique: false
+    description: "Product identifier"
+
+  - name: "order_date"
+    dtype: "date"
+    nullable: false
+    unique: false
+    description: "Date the order was placed"
+
+  - name: "quantity"
+    dtype: "integer"
+    nullable: false
+    unique: false
+    description: "Number of units ordered"
+    constraints:
+      - constraint_type: "min"
+        value: 1
+        message: "Quantity must be at least 1"
+      - constraint_type: "max"
+        value: 10000
+        message: "Quantity cannot exceed 10000"
+
+  - name: "unit_price"
+    dtype: "float"
+    nullable: false
+    unique: false
+    description: "Price per unit in USD"
+    constraints:
+      - constraint_type: "min"
+        value: 0.01
+        message: "Unit price must be positive"
+
+  - name: "total_amount"
+    dtype: "float"
+    nullable: false
+    unique: false
+    description: "Total order amount (quantity * unit_price)"
+    constraints:
+      - constraint_type: "min"
+        value: 0.01
+        message: "Total amount must be positive"
+
+  - name: "region"
+    dtype: "string"
+    nullable: true
+    unique: false
+    description: "Sales region"
+    constraints:
+      - constraint_type: "allowed_values"
+        value: ["North", "South", "East", "West", "Central", "UNKNOWN"]
+        message: "Must be one of the defined regions"
+
+  - name: "status"
+    dtype: "string"
+    nullable: false
+    unique: false
+    description: "Order status"
+    constraints:
+      - constraint_type: "allowed_values"
+        value: ["Pending", "Processing", "Shipped", "Delivered", "Cancelled", "Refunded"]
+        message: "Must be a valid order status"
+
+  - name: "sales_rep"
+    dtype: "string"
+    nullable: true
+    unique: false
+    description: "Sales representative name"

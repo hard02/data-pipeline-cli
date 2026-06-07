@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Audit Report — Correlation ID: {{ correlation_id }}</title>
+    <style>
+        :root {
+            --bg-color: #0f172a;
+            --surface-color: #1e293b;
+            --text-primary: #f8fafc;
+            --text-secondary: #94a3b8;
+            --border-color: #334155;
+            --success-color: #10b981;
+            --warning-color: #f59e0b;
+            --danger-color: #ef4444;
+        }
+        body { font-family: 'Inter', sans-serif; background: var(--bg-color); color: var(--text-primary); padding: 2rem; margin: 0; }
+        .container { max-width: 1200px; margin: 0 auto; }
+        .header { margin-bottom: 2rem; border-bottom: 1px solid var(--border-color); padding-bottom: 1rem; }
+        h1 { margin: 0; color: var(--text-primary); }
+        .card { background: var(--surface-color); border: 1px solid var(--border-color); padding: 1.5rem; border-radius: 8px; margin-bottom: 2rem; }
+        table { width: 100%; border-collapse: collapse; background: var(--surface-color); border-radius: 8px; overflow: hidden; }
+        td, th { padding: 1rem; text-align: left; border-bottom: 1px solid var(--border-color); }
+        th { background: #0f172a; color: var(--text-secondary); }
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1rem; margin-bottom: 2rem; }
+        .stat-value { font-size: 2rem; font-weight: bold; }
+        .badge { display: inline-block; padding: 0.25rem 0.5rem; border-radius: 4px; font-weight: bold; font-size: 0.8rem; }
+        .badge-success { background: rgba(16, 185, 129, 0.2); color: var(--success-color); }
+        .badge-failure { background: rgba(239, 68, 68, 0.2); color: var(--danger-color); }
+        .badge-partial { background: rgba(245, 158, 11, 0.2); color: var(--warning-color); }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>Pipeline Audit Report</h1>
+            <p style="color: var(--text-secondary);">Correlation ID: {{ correlation_id }}</p>
+        </div>
+
+        <div class="grid">
+            <div class="card">
+                <div style="color: var(--text-secondary);">Total Events</div>
+                <div class="stat-value">{{ total_events }}</div>
+            </div>
+            <div class="card">
+                <div style="color: var(--text-secondary);">Successful</div>
+                <div class="stat-value" style="color: var(--success-color);">{{ by_outcome.get('success', 0) }}</div>
+            </div>
+            <div class="card">
+                <div style="color: var(--text-secondary);">Failed</div>
+                <div class="stat-value" style="color: var(--danger-color);">{{ by_outcome.get('failure', 0) }}</div>
+            </div>
+            <div class="card">
+                <div style="color: var(--text-secondary);">Average Duration</div>
+                <div class="stat-value">{{ "%.1f"|format(average_duration_ms) }} ms</div>
+            </div>
+        </div>
+
+        <h2>Event Timeline</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>Timestamp</th>
+                    <th>Stage</th>
+                    <th>Command</th>
+                    <th>Actor</th>
+                    <th>Outcome</th>
+                    <th>Duration (ms)</th>
+                </tr>
+            </thead>
+            <tbody>
+                {% for event in timeline %}
+                <tr>
+                    <td style="color: var(--text-secondary);">{{ event.timestamp }}</td>
+                    <td>{{ event.stage }}</td>
+                    <td><strong>{{ event.command }}</strong></td>
+                    <td>{{ event.actor }}</td>
+                    <td>
+                        <span class="badge badge-{{ event.outcome }}">
+                            {{ event.outcome | upper }}
+                        </span>
+                    </td>
+                    <td>{{ "%.1f"|format(event.duration_ms) }}</td>
+                </tr>
+                {% endfor %}
+            </tbody>
+        </table>
+
+        {% if failure_details %}
+        <h2 style="margin-top: 2rem; color: var(--danger-color);">Failure Details</h2>
+        <div class="card" style="border-color: var(--danger-color);">
+            <ul style="color: var(--danger-color); margin: 0; padding-left: 1rem;">
+                {% for detail in failure_details %}
+                <li style="margin-bottom: 0.5rem;">
+                    <strong>{{ detail.command }}</strong> at {{ detail.timestamp }}: {{ detail.error_message }}
+                </li>
+                {% endfor %}
+            </ul>
+        </div>
+        {% endif %}
+    </div>
+</body>
+</html>

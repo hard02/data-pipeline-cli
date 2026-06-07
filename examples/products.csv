@@ -1,0 +1,201 @@
+product_id,product_name,category,brand,sku,unit_cost,list_price,stock_quantity,is_active,weight_kg
+P0001,ReadMore Lite 1,Automotive,FreshFoods,SKU-000001,94.25,434.67,2139,False,46.658
+P0002,TechCo Pro 2,Clothing,StyleBrand,SKU-000002,5.27,460.49,864,True,15.733
+P0003,FreshFoods Lite 3,Home & Garden,ReadMore,SKU-000003,62.2,37.68,5169,False,35.21
+P0004,SportMax Max 4,Clothing,HomePlus,SKU-000004,180.26,80.25,6802,True,30.953
+P0005,HomePlus Essential 5,Beauty,SportMax,SKU-000005,138.3,452.31,1857,True,4.944
+P0006,TechCo Lite 6,Automotive,GlowUp,SKU-000006,76.49,89.38,326,True,29.286
+P0007,HomePlus Plus 7,Electronics,GlowUp,SKU-000007,189.37,285.56,5566,True,3.538
+P0008,HomePlus Essential 8,Sports,AutoParts,SKU-000008,183.44,59.93,3229,True,39.66
+P0009,StyleBrand Max 9,Beauty,TechCo,SKU-000009,124.75,297.21,2769,True,9.682
+P0010,SportMax Essential 10,Electronics,GlowUp,SKU-000010,64.39,87.61,3912,True,49.808
+P0011,FreshFoods Pro 11,Sports,GlowUp,SKU-000011,132.22,169.79,514,True,46.335
+P0012,TechCo Essential 12,Electronics,SportMax,SKU-000012,76.75,452.74,6226,False,
+P0013,SportMax Plus 13,Food & Beverage,FreshFoods,SKU-000013,160.83,427.55,6955,False,6.704
+P0014,FreshFoods Max 14,Books,GlowUp,SKU-000014,57.05,46.24,7370,True,45.676
+P0015,StyleBrand Pro 15,Home & Garden,StyleBrand,SKU-000015,49.35,92.67,1064,True,11.924
+P0016,StyleBrand Pro 16,Electronics,TechCo,SKU-000016,147.56,173.86,1153,True,48.286
+P0017,GlowUp Max 17,Clothing,StyleBrand,SKU-000017,12.18,73.66,1329,True,47.574
+P0018,TechCo Plus 18,Books,ReadMore,SKU-000018,10.95,44.31,5249,True,9.945
+P0019,GlowUp Essential 19,Home & Garden,GlowUp,SKU-000019,58.32,339.7,1003,False,0.415
+P0020,HomePlus Lite 20,Sports,HomePlus,SKU-000020,175.76,289.84,3102,True,3.881
+P0021,HomePlus Max 21,Books,HomePlus,SKU-000021,79.54,418.84,4861,False,14.342
+P0022,AutoParts Max 22,Food & Beverage,ReadMore,SKU-000022,106.58,329.15,4123,True,3.326
+P0023,StyleBrand Plus 23,Food & Beverage,TechCo,SKU-000023,124.35,409.76,1309,False,
+P0024,StyleBrand Max 24,Food & Beverage,StyleBrand,SKU-000024,114.27,364.94,5227,False,40.567
+P0025,FreshFoods Plus 25,Sports,GlowUp,SKU-000025,63.38,499.55,3117,True,2.231
+P0026,FreshFoods Plus 26,Beauty,GlowUp,SKU-000026,65.55,399.14,6606,False,23.273
+P0027,HomePlus Lite 27,Automotive,AutoParts,SKU-000027,189.98,437.31,5189,False,31.646
+P0028,AutoParts Max 28,Electronics,AutoParts,SKU-000028,158.48,332.58,2830,True,9.277
+P0029,StyleBrand Pro 29,Automotive,GlowUp,SKU-000029,30.83,171.97,355,False,15.246
+P0030,SportMax Lite 30,Books,GlowUp,SKU-000030,121.76,252.07,7128,True,33.323
+P0031,FreshFoods Pro 31,Clothing,FreshFoods,SKU-000031,141.5,305.87,2317,True,24.762
+P0032,ReadMore Plus 32,Beauty,TechCo,SKU-000032,191.41,317.6,5547,True,21.507
+P0033,StyleBrand Essential 33,Home & Garden,SportMax,SKU-000033,68.88,189.81,2099,True,23.729
+P0034,TechCo Plus 34,Food & Beverage,AutoParts,SKU-000034,49.98,472.57,3824,True,45.102
+P0035,GlowUp Max 35,Food & Beverage,FreshFoods,SKU-000035,139.97,451.42,5272,True,30.508
+P0036,ReadMore Plus 36,Beauty,TechCo,SKU-000036,63.38,440.96,6293,True,4.157
+P0037,GlowUp Plus 37,Sports,StyleBrand,SKU-000037,90.45,389.83,4525,True,38.91
+P0038,GlowUp Lite 38,Books,TechCo,SKU-000038,66.12,413.29,7906,True,47.838
+P0039,GlowUp Max 39,Books,ReadMore,SKU-000039,191.59,300.81,1972,True,36.801
+P0040,ReadMore Essential 40,Sports,ReadMore,SKU-000040,158.35,214.38,178,True,7.289
+P0041,TechCo Pro 41,Automotive,StyleBrand,SKU-000041,74.36,389.02,2418,False,27.808
+P0042,GlowUp Max 42,Clothing,SportMax,SKU-000042,91.73,102.9,9937,False,29.365
+P0043,FreshFoods Pro 43,Clothing,TechCo,SKU-000043,173.68,278.52,6042,True,36.053
+P0044,TechCo Plus 44,Food & Beverage,AutoParts,SKU-000044,36.42,308.48,565,True,37.849
+P0045,TechCo Essential 45,Electronics,HomePlus,SKU-000045,99.84,463.84,2292,True,8.253
+P0046,ReadMore Pro 46,Food & Beverage,FreshFoods,SKU-000046,68.29,209.26,1139,False,3.201
+P0047,AutoParts Plus 47,Home & Garden,StyleBrand,SKU-000047,163.06,227.01,1888,True,2.92
+P0048,TechCo Pro 48,Books,GlowUp,SKU-000048,9.44,113.41,3811,True,6.97
+P0049,FreshFoods Max 49,Automotive,AutoParts,SKU-000049,4.83,383.94,8064,True,34.887
+P0050,StyleBrand Pro 50,Books,TechCo,SKU-000050,42.56,293.46,117,True,29.121
+P0051,FreshFoods Essential 51,Home & Garden,AutoParts,SKU-000051,43.34,270.43,4610,True,25.593
+P0052,HomePlus Lite 52,Sports,FreshFoods,SKU-000052,39.96,449.47,6432,True,22.637
+P0053,GlowUp Essential 53,Automotive,ReadMore,SKU-000053,37.78,25.62,1748,True,28.553
+P0054,SportMax Lite 54,Sports,FreshFoods,SKU-000054,93.29,325.68,3765,True,1.288
+P0055,TechCo Lite 55,Home & Garden,FreshFoods,SKU-000055,42.06,473.66,6366,True,19.599
+P0056,HomePlus Plus 56,Beauty,SportMax,SKU-000056,159.21,335.18,4071,True,44.232
+P0057,TechCo Essential 57,Electronics,TechCo,SKU-000057,189.41,465.43,4971,False,28.449
+P0058,HomePlus Pro 58,Electronics,FreshFoods,SKU-000058,43.85,99.44,6933,True,20.933
+P0059,TechCo Max 59,Electronics,StyleBrand,SKU-000059,61.11,135.05,3353,True,37.239
+P0060,TechCo Plus 60,Home & Garden,TechCo,SKU-000060,23.4,363.78,7458,True,35.174
+P0061,GlowUp Pro 61,Home & Garden,ReadMore,SKU-000061,13.97,340.62,489,True,41.54
+P0062,AutoParts Lite 62,Electronics,TechCo,SKU-000062,131.67,479.92,4601,True,10.215
+P0063,SportMax Pro 63,Sports,ReadMore,SKU-000063,47.73,226.75,31,True,41.786
+P0064,AutoParts Essential 64,Beauty,ReadMore,SKU-000064,143.4,372.55,4694,True,18.428
+P0065,GlowUp Essential 65,Home & Garden,FreshFoods,SKU-000065,132.06,188.78,9027,True,32.002
+P0066,AutoParts Lite 66,Automotive,FreshFoods,SKU-000066,94.03,176.98,4791,True,37.608
+P0067,GlowUp Essential 67,Automotive,FreshFoods,SKU-000067,192.32,47.79,4148,True,17.998
+P0068,GlowUp Plus 68,Home & Garden,TechCo,SKU-000068,69.35,459.56,2376,True,41.617
+P0069,HomePlus Essential 69,Home & Garden,ReadMore,SKU-000069,165.11,201.19,6864,True,27.245
+P0070,StyleBrand Essential 70,Electronics,SportMax,SKU-000070,186.97,334.0,2698,True,39.407
+P0071,GlowUp Pro 71,Food & Beverage,FreshFoods,SKU-000071,110.14,200.51,6435,True,37.516
+P0072,StyleBrand Lite 72,Beauty,HomePlus,SKU-000072,167.04,448.14,3085,True,48.467
+P0073,StyleBrand Plus 73,Home & Garden,StyleBrand,SKU-000073,139.29,156.75,6653,True,27.144
+P0074,StyleBrand Lite 74,Electronics,TechCo,SKU-000074,7.19,64.93,3042,True,22.685
+P0075,StyleBrand Plus 75,Food & Beverage,AutoParts,SKU-000075,3.1,300.79,5622,False,15.259
+P0076,GlowUp Essential 76,Electronics,GlowUp,SKU-000076,195.43,252.5,5758,True,23.733
+P0077,AutoParts Essential 77,Clothing,AutoParts,SKU-000077,138.03,312.01,5751,False,19.06
+P0078,GlowUp Pro 78,Beauty,SportMax,SKU-000078,109.2,46.07,1540,False,16.935
+P0079,GlowUp Pro 79,Food & Beverage,SportMax,SKU-000079,110.97,353.5,7392,True,4.838
+P0080,HomePlus Essential 80,Electronics,GlowUp,SKU-000080,14.75,94.71,4501,False,26.83
+P0081,TechCo Max 81,Clothing,GlowUp,SKU-000081,35.61,228.6,2666,True,16.638
+P0082,StyleBrand Lite 82,Clothing,ReadMore,SKU-000082,96.95,128.28,6345,True,2.289
+P0083,HomePlus Lite 83,Food & Beverage,GlowUp,SKU-000083,46.52,225.11,1902,True,6.687
+P0084,TechCo Plus 84,Beauty,FreshFoods,SKU-000084,159.07,217.84,8604,True,5.406
+P0085,GlowUp Pro 85,Sports,AutoParts,SKU-000085,111.9,214.02,1067,True,47.438
+P0086,FreshFoods Plus 86,Automotive,ReadMore,SKU-000086,181.42,438.39,1982,True,28.564
+P0087,ReadMore Plus 87,Food & Beverage,SportMax,SKU-000087,96.1,485.58,3039,False,2.084
+P0088,ReadMore Lite 88,Sports,HomePlus,SKU-000088,149.58,198.4,6092,True,0.707
+P0089,SportMax Essential 89,Electronics,SportMax,SKU-000089,176.2,72.85,3992,False,9.514
+P0090,GlowUp Plus 90,Beauty,ReadMore,SKU-000090,20.71,196.99,8870,True,6.435
+P0091,HomePlus Pro 91,Beauty,StyleBrand,SKU-000091,113.67,127.3,6774,True,41.416
+P0092,AutoParts Pro 92,Automotive,TechCo,SKU-000092,174.26,391.41,453,True,46.546
+P0093,AutoParts Plus 93,Books,HomePlus,SKU-000093,96.39,474.95,8348,False,37.796
+P0094,HomePlus Lite 94,Sports,GlowUp,SKU-000094,154.85,219.21,506,False,4.334
+P0095,HomePlus Pro 95,Food & Beverage,SportMax,SKU-000095,79.26,234.93,5594,True,30.304
+P0096,SportMax Plus 96,Beauty,AutoParts,SKU-000096,151.73,420.56,9659,True,4.64
+P0097,GlowUp Max 97,Clothing,SportMax,SKU-000097,126.2,467.41,4734,True,45.3
+P0098,ReadMore Essential 98,Books,FreshFoods,SKU-000098,194.5,99.96,5488,False,29.928
+P0099,ReadMore Essential 99,Home & Garden,SportMax,SKU-000099,38.8,344.56,8892,True,23.188
+P0100,HomePlus Pro 100,Sports,ReadMore,SKU-000100,41.94,396.02,5527,True,40.498
+P0101,FreshFoods Lite 101,Automotive,GlowUp,SKU-000101,143.69,466.58,7521,True,30.339
+P0102,SportMax Pro 102,Automotive,AutoParts,SKU-000102,1.65,98.52,4174,False,49.544
+P0103,SportMax Essential 103,Automotive,ReadMore,SKU-000103,53.87,490.88,8020,True,19.406
+P0104,StyleBrand Lite 104,Home & Garden,StyleBrand,SKU-000104,72.91,401.64,892,True,13.94
+P0105,SportMax Lite 105,Clothing,AutoParts,SKU-000105,41.77,446.2,9282,True,
+P0106,FreshFoods Essential 106,Sports,SportMax,SKU-000106,86.53,119.09,9890,True,17.742
+P0107,ReadMore Lite 107,Electronics,FreshFoods,SKU-000107,152.71,90.06,6279,True,0.97
+P0108,HomePlus Pro 108,Sports,GlowUp,SKU-000108,25.79,126.87,6658,True,30.519
+P0109,HomePlus Lite 109,Sports,StyleBrand,SKU-000109,1.63,337.22,7130,False,11.686
+P0110,StyleBrand Plus 110,Beauty,GlowUp,SKU-000110,30.93,444.62,6228,True,13.659
+P0111,GlowUp Plus 111,Food & Beverage,FreshFoods,SKU-000111,5.12,256.24,6355,False,18.711
+P0112,StyleBrand Essential 112,Automotive,HomePlus,SKU-000112,157.83,107.53,5148,True,12.513
+P0113,SportMax Lite 113,Automotive,GlowUp,SKU-000113,192.17,344.81,9229,True,3.328
+P0114,TechCo Plus 114,Food & Beverage,FreshFoods,SKU-000114,76.81,248.02,7296,False,12.821
+P0115,ReadMore Max 115,Food & Beverage,SportMax,SKU-000115,96.23,88.43,9592,True,48.96
+P0116,FreshFoods Pro 116,Books,StyleBrand,SKU-000116,141.71,83.58,9057,True,26.31
+P0117,SportMax Plus 117,Home & Garden,SportMax,SKU-000117,29.19,220.77,3047,True,8.415
+P0118,StyleBrand Lite 118,Clothing,TechCo,SKU-000118,114.95,392.63,2882,True,47.107
+P0119,HomePlus Lite 119,Electronics,ReadMore,SKU-000119,120.92,43.14,1663,True,9.019
+P0120,StyleBrand Plus 120,Food & Beverage,HomePlus,SKU-000120,31.39,466.41,4024,True,8.673
+P0121,SportMax Essential 121,Electronics,TechCo,SKU-000121,79.37,87.67,7685,True,12.172
+P0122,FreshFoods Essential 122,Sports,GlowUp,SKU-000122,49.91,91.7,1800,True,30.34
+P0123,TechCo Pro 123,Automotive,HomePlus,SKU-000123,1.11,233.08,8027,False,36.339
+P0124,GlowUp Essential 124,Food & Beverage,AutoParts,SKU-000124,150.57,264.12,6679,True,25.036
+P0125,TechCo Lite 125,Clothing,FreshFoods,SKU-000125,168.55,62.19,6756,False,18.744
+P0126,FreshFoods Plus 126,Books,TechCo,SKU-000126,43.9,388.66,2411,False,39.547
+P0127,HomePlus Max 127,Automotive,ReadMore,SKU-000127,29.32,450.75,7193,True,23.371
+P0128,GlowUp Max 128,Books,GlowUp,SKU-000128,26.95,480.01,4020,True,46.145
+P0129,SportMax Max 129,Electronics,FreshFoods,SKU-000129,93.55,196.35,7100,True,17.803
+P0130,GlowUp Pro 130,Beauty,StyleBrand,SKU-000130,71.14,100.77,8302,True,
+P0131,StyleBrand Lite 131,Sports,TechCo,SKU-000131,5.91,113.25,8537,True,
+P0132,AutoParts Max 132,Beauty,FreshFoods,SKU-000132,124.73,146.04,834,True,37.949
+P0133,AutoParts Essential 133,Electronics,StyleBrand,SKU-000133,199.73,80.9,6191,True,22.049
+P0134,SportMax Lite 134,Home & Garden,ReadMore,SKU-000134,19.54,195.03,6461,True,
+P0135,SportMax Pro 135,Home & Garden,ReadMore,SKU-000135,84.26,100.86,2484,False,12.832
+P0136,ReadMore Pro 136,Clothing,HomePlus,SKU-000136,171.91,136.43,7907,True,45.765
+P0137,HomePlus Plus 137,Clothing,StyleBrand,SKU-000137,134.21,406.79,5615,True,47.788
+P0138,SportMax Essential 138,Food & Beverage,FreshFoods,SKU-000138,105.82,335.54,9662,True,38.937
+P0139,ReadMore Lite 139,Electronics,AutoParts,SKU-000139,97.2,167.44,8336,True,36.241
+P0140,AutoParts Pro 140,Sports,SportMax,SKU-000140,22.19,78.25,3663,True,12.512
+P0141,HomePlus Pro 141,Food & Beverage,AutoParts,SKU-000141,148.76,212.55,5426,True,8.206
+P0142,GlowUp Pro 142,Food & Beverage,TechCo,SKU-000142,87.69,408.46,2523,False,1.627
+P0143,FreshFoods Pro 143,Sports,ReadMore,SKU-000143,97.82,498.91,6493,True,42.488
+P0144,SportMax Lite 144,Home & Garden,FreshFoods,SKU-000144,32.68,166.94,6174,True,4.207
+P0145,TechCo Lite 145,Automotive,GlowUp,SKU-000145,179.42,467.52,2488,True,
+P0146,HomePlus Pro 146,Home & Garden,SportMax,SKU-000146,196.76,186.55,5853,True,
+P0147,SportMax Max 147,Clothing,TechCo,SKU-000147,199.27,45.76,647,True,9.693
+P0148,HomePlus Plus 148,Beauty,StyleBrand,SKU-000148,54.2,149.26,8619,True,14.294
+P0149,StyleBrand Plus 149,Sports,HomePlus,SKU-000149,129.05,351.47,1574,False,34.483
+P0150,TechCo Plus 150,Food & Beverage,HomePlus,SKU-000150,139.29,406.08,5877,True,35.312
+P0151,AutoParts Plus 151,Books,SportMax,SKU-000151,133.58,109.22,7557,True,1.936
+P0152,TechCo Essential 152,Clothing,HomePlus,SKU-000152,22.43,227.22,2446,True,16.703
+P0153,FreshFoods Essential 153,Books,GlowUp,SKU-000153,87.63,65.7,9045,True,10.568
+P0154,GlowUp Pro 154,Food & Beverage,HomePlus,SKU-000154,78.77,175.82,801,True,40.201
+P0155,AutoParts Lite 155,Beauty,GlowUp,SKU-000155,132.01,201.76,5301,False,16.413
+P0156,AutoParts Max 156,Home & Garden,TechCo,SKU-000156,173.97,86.27,4105,False,43.788
+P0157,FreshFoods Lite 157,Electronics,HomePlus,SKU-000157,48.76,303.94,4552,True,20.952
+P0158,TechCo Max 158,Food & Beverage,FreshFoods,SKU-000158,68.1,56.78,8209,True,16.693
+P0159,SportMax Essential 159,Automotive,ReadMore,SKU-000159,87.55,475.16,645,False,29.59
+P0160,SportMax Essential 160,Beauty,TechCo,SKU-000160,57.61,13.87,9655,True,43.924
+P0161,GlowUp Essential 161,Books,FreshFoods,SKU-000161,167.13,115.34,4336,True,42.623
+P0162,ReadMore Essential 162,Sports,AutoParts,SKU-000162,53.81,267.72,664,True,22.518
+P0163,AutoParts Pro 163,Automotive,TechCo,SKU-000163,191.77,402.18,4483,False,
+P0164,SportMax Essential 164,Electronics,GlowUp,SKU-000164,197.78,110.64,9049,True,42.776
+P0165,AutoParts Essential 165,Food & Beverage,HomePlus,SKU-000165,109.47,104.13,7036,True,12.355
+P0166,GlowUp Pro 166,Clothing,HomePlus,SKU-000166,186.29,366.85,2769,True,20.837
+P0167,AutoParts Lite 167,Home & Garden,FreshFoods,SKU-000167,20.42,466.21,5070,True,7.863
+P0168,StyleBrand Pro 168,Books,StyleBrand,SKU-000168,155.95,398.24,4424,True,22.619
+P0169,StyleBrand Essential 169,Beauty,StyleBrand,SKU-000169,96.77,309.11,1364,True,17.727
+P0170,AutoParts Lite 170,Sports,TechCo,SKU-000170,182.27,312.07,1415,True,17.171
+P0171,ReadMore Plus 171,Food & Beverage,TechCo,SKU-000171,68.7,197.69,7084,True,38.816
+P0172,AutoParts Lite 172,Home & Garden,ReadMore,SKU-000172,124.59,244.29,9606,True,37.258
+P0173,GlowUp Essential 173,Beauty,AutoParts,SKU-000173,65.12,187.59,687,True,0.286
+P0174,FreshFoods Pro 174,Food & Beverage,FreshFoods,SKU-000174,83.69,419.57,5163,False,42.167
+P0175,StyleBrand Essential 175,Home & Garden,GlowUp,SKU-000175,99.37,498.09,5582,True,1.721
+P0176,FreshFoods Lite 176,Sports,AutoParts,SKU-000176,59.4,430.04,899,True,49.92
+P0177,SportMax Plus 177,Home & Garden,SportMax,SKU-000177,68.65,208.95,1218,True,15.488
+P0178,SportMax Plus 178,Electronics,TechCo,SKU-000178,196.27,167.24,1524,True,30.185
+P0179,StyleBrand Max 179,Clothing,StyleBrand,SKU-000179,194.95,385.16,5215,True,10.694
+P0180,StyleBrand Lite 180,Electronics,SportMax,SKU-000180,62.99,381.51,8868,True,27.492
+P0181,SportMax Essential 181,Sports,StyleBrand,SKU-000181,179.17,377.39,667,True,21.067
+P0182,FreshFoods Max 182,Electronics,HomePlus,SKU-000182,14.68,474.75,9638,True,23.901
+P0183,GlowUp Max 183,Automotive,StyleBrand,SKU-000183,53.59,297.47,9194,True,8.502
+P0184,StyleBrand Pro 184,Beauty,ReadMore,SKU-000184,146.02,67.7,8350,True,0.364
+P0185,SportMax Essential 185,Books,GlowUp,SKU-000185,109.97,34.39,3457,False,26.436
+P0186,FreshFoods Lite 186,Automotive,AutoParts,SKU-000186,182.24,147.39,4080,True,12.824
+P0187,GlowUp Pro 187,Clothing,AutoParts,SKU-000187,118.56,374.66,2100,True,29.052
+P0188,ReadMore Lite 188,Electronics,ReadMore,SKU-000188,199.63,373.72,1182,False,10.985
+P0189,StyleBrand Essential 189,Electronics,ReadMore,SKU-000189,143.73,415.84,225,False,10.396
+P0190,HomePlus Lite 190,Clothing,FreshFoods,SKU-000190,65.7,208.51,8501,True,10.157
+P0191,HomePlus Lite 191,Automotive,FreshFoods,SKU-000191,38.41,334.6,3977,False,13.767
+P0192,TechCo Max 192,Electronics,AutoParts,SKU-000192,93.25,35.4,976,False,10.272
+P0193,StyleBrand Max 193,Home & Garden,SportMax,SKU-000193,56.59,215.95,225,False,26.527
+P0194,GlowUp Max 194,Sports,ReadMore,SKU-000194,90.42,345.77,4515,False,13.555
+P0195,GlowUp Lite 195,Beauty,HomePlus,SKU-000195,4.41,121.04,7961,False,47.431
+P0196,HomePlus Pro 196,Sports,FreshFoods,SKU-000196,104.88,346.5,4453,True,1.113
+P0197,StyleBrand Lite 197,Sports,SportMax,SKU-000197,162.13,380.08,9108,True,48.875
+P0198,TechCo Lite 198,Electronics,FreshFoods,SKU-000198,153.93,385.99,6876,True,
+P0199,ReadMore Lite 199,Clothing,SportMax,SKU-000199,144.46,215.3,4455,True,33.525
+P0200,FreshFoods Pro 200,Automotive,GlowUp,SKU-000200,125.3,445.68,5320,True,17.908

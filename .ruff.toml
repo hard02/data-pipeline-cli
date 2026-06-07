@@ -1,0 +1,18 @@
+target-version = "py312"
+line-length = 120
+
+[lint]
+select = ["E", "F", "W", "I", "N", "UP", "B", "C4", "SIM", "RET"]
+ignore = [
+    "E501",   # line length handled by formatter
+    "B008",   # function calls in default args (click uses this)
+    "N815",   # mixed case variables (pydantic models)
+]
+
+[lint.per-file-ignores]
+"tests/**" = ["S101", "S603", "S607"]
+
+[format]
+quote-style = "double"
+indent-style = "space"
+skip-magic-trailing-comma = false

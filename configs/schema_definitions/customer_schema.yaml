@@ -1,0 +1,87 @@
+# Customer Dataset Schema Definition
+
+name: "customer_schema"
+version: "1.0.0"
+description: "Schema for the customer master dataset"
+
+columns:
+  - name: "customer_id"
+    dtype: "string"
+    nullable: false
+    unique: true
+    description: "Unique customer identifier"
+    is_sensitive: false
+
+  - name: "first_name"
+    dtype: "string"
+    nullable: false
+    unique: false
+    description: "Customer first name"
+    is_sensitive: true
+
+  - name: "last_name"
+    dtype: "string"
+    nullable: false
+    unique: false
+    description: "Customer last name"
+    is_sensitive: true
+
+  - name: "email"
+    dtype: "string"
+    nullable: false
+    unique: true
+    description: "Customer email address"
+    is_sensitive: true
+    constraints:
+      - constraint_type: "pattern"
+        value: "^[^@]+@[^@]+\\.[^@]+$"
+        message: "Must be a valid email address"
+
+  - name: "phone"
+    dtype: "string"
+    nullable: true
+    unique: false
+    description: "Customer phone number"
+    is_sensitive: true
+
+  - name: "country"
+    dtype: "string"
+    nullable: false
+    unique: false
+    description: "Country code (ISO 3166-1 alpha-2)"
+    constraints:
+      - constraint_type: "pattern"
+        value: "^[A-Z]{2}$"
+        message: "Must be a 2-letter ISO country code"
+
+  - name: "city"
+    dtype: "string"
+    nullable: true
+    unique: false
+    description: "City name"
+
+  - name: "registration_date"
+    dtype: "date"
+    nullable: false
+    unique: false
+    description: "Date customer registered"
+
+  - name: "segment"
+    dtype: "string"
+    nullable: true
+    unique: false
+    description: "Customer segment"
+    constraints:
+      - constraint_type: "allowed_values"
+        value: ["Consumer", "Corporate", "Home Office", "SMB", "Enterprise"]
+        message: "Must be a valid customer segment"
+
+  - name: "lifetime_value"
+    dtype: "float"
+    nullable: true
+    unique: false
+    description: "Estimated customer lifetime value"
+    constraints:
+      - constraint_type: "min"
+        value: 0.0
+        message: "Lifetime value must be non-negative"

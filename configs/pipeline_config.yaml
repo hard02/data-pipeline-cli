@@ -1,0 +1,98 @@
+# DataPipeline CLI — Master Configuration
+# All pipeline behavior is controlled from this file.
+# Override any value with environment variables: DATAPIPELINE_<SECTION>_<KEY>=value
+
+version: "1.0.0"
+
+# ---------------------------------------------------------------------------
+# Ingestion Settings
+# ---------------------------------------------------------------------------
+ingestion:
+  chunk_size: 10000       # Rows per chunk for large file processing
+  encoding: "utf-8"       # File encoding (utf-8, latin-1, etc.)
+  delimiter: ","          # CSV delimiter
+  skip_blank_lines: true
+
+# ---------------------------------------------------------------------------
+# Validation Settings
+# ---------------------------------------------------------------------------
+validation:
+  strict: false                          # Fail hard on any rule violation
+  schema_dir: "configs/schema_definitions"
+  default_schema: ""                     # Default schema name (without .yaml)
+  max_sample_failures: 10                # Max sample failures shown per rule
+
+# ---------------------------------------------------------------------------
+# Transformation Steps
+# Define a sequence of transformations to apply during pipeline execution.
+# Remove or comment out this section to skip transformations.
+# ---------------------------------------------------------------------------
+transformation:
+  atomic: true    # Rollback all steps on any single failure
+  steps: []
+  # Example steps (uncomment to enable):
+  # - name: standardize
+  #   column: "status"
+  #   mode: "lowercase"
+  # - name: fill_null
+  #   column: "region"
+  #   strategy: "value"
+  #   value: "UNKNOWN"
+  # - name: type_conversion
+  #   column: "revenue"
+  #   target_type: "float"
+
+# ---------------------------------------------------------------------------
+# Anomaly Detection
+# ---------------------------------------------------------------------------
+anomaly:
+  zscore_threshold: 3.0           # Z-score threshold for outlier detection
+  iqr_multiplier: 1.5             # IQR multiplier for fence calculation
+  null_spike_threshold: 0.5       # Fraction of nulls that triggers WARNING
+  duplicate_spike_threshold: 0.3  # Fraction of duplicates that triggers WARNING
+  volume_change_threshold: 0.5    # Volume change fraction that triggers WARNING
+  enabled_detectors:
+    - zscore
+    - iqr
+    - null_spike
+    - duplicate_spike
+    - volume_anomaly
+
+# ---------------------------------------------------------------------------
+# Governance Defaults
+# These are defaults; CLI flags (--owner, --steward) take precedence.
+# ---------------------------------------------------------------------------
+governance:
+  owner: ""                    # Default dataset owner
+  steward: ""                  # Default data steward
+  domain: ""                   # Business domain (e.g., "retail", "finance")
+  classification: "internal"   # public | internal | confidential | restricted
+  tags: []
+  require_owner: false         # Fail pipeline if owner is not set
+
+# ---------------------------------------------------------------------------
+# Output & Reporting
+# ---------------------------------------------------------------------------
+output:
+  directory: "reports"
+  formats:
+    - json
+    - markdown
+  report_types:
+    - quality
+    - governance
+
+# ---------------------------------------------------------------------------
+# Logging
+# ---------------------------------------------------------------------------
+logging:
+  level: "INFO"           # DEBUG | INFO | WARNING | ERROR | CRITICAL
+  directory: "logs"
+  json_logs: true         # Write structured JSON log file
+  console_logs: true      # Write human-readable console output
+
+# ---------------------------------------------------------------------------
+# Persistence
+# ---------------------------------------------------------------------------
+persistence:
+  db_path: "datapipeline.db"    # SQLite database path (relative to project root)

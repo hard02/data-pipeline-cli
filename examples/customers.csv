@@ -1,0 +1,501 @@
+customer_id,first_name,last_name,email,phone,country,city,registration_date,segment,lifetime_value
+C00001,Mary,Garcia,user1@example.com,+1-555-562-5991,GB,São Paulo,2020-12-29,Consumer,30188.03
+C00002,James,Williams,user2@example.com,+1-555-495-5650,AU,São Paulo,2020-05-23,SMB,
+C00003,William,Smith,user3@example.com,+1-555-980-7731,IN,London,2020-09-21,Enterprise,37169.98
+C00004,Michael,Brown,user4@example.com,+1-555-310-6075,IN,Tokyo,2020-11-21,Enterprise,15550.17
+C00005,Patricia,Wilson,user5@example.com,+1-555-569-5512,AU,,2020-10-19,SMB,
+C00006,Michael,Taylor,user6@example.com,+1-555-638-6388,SG,Tokyo,2022-08-05,Enterprise,
+C00007,Mary,Jones,user7@example.com,+1-555-567-6681,DE,Toronto,2022-04-30,Corporate,30905.94
+C00008,Michael,Davis,user8@example.com,+1-555-774-4005,SG,New York,2021-05-05,Corporate,31422.76
+C00009,Robert,Johnson,user9@example.com,+1-555-839-4559,JP,São Paulo,2020-09-05,Home Office,
+C00010,Mary,Wilson,user10@example.com,+1-555-433-7719,JP,Sydney,2022-11-02,Consumer,3706.11
+C00011,Linda,Miller,user11@example.com,+1-555-508-4185,IN,,2021-05-28,Consumer,6867.2
+C00012,Linda,Davis,user12@example.com,+1-555-184-9985,AU,Tokyo,2020-10-14,SMB,42086.05
+C00013,John,Smith,user13@example.com,+1-555-281-5819,GB,Mumbai,2020-12-10,Consumer,609.97
+C00014,Robert,Williams,user14@example.com,+1-555-282-4549,US,São Paulo,2021-03-18,SMB,41833.23
+C00015,William,Johnson,user15@example.com,+1-555-415-8274,US,New York,2022-02-11,Corporate,18763.5
+C00016,Patricia,Brown,user16@example.com,,IN,,2020-01-30,Home Office,34013.98
+C00017,Mary,Brown,user17@example.com,+1-555-198-3750,CA,,2022-11-15,Consumer,16167.84
+C00018,Patricia,Taylor,user18@example.com,+1-555-654-7472,IN,Sydney,2020-08-04,Home Office,798.98
+C00019,Jennifer,Smith,user19@example.com,+1-555-569-4606,GB,Berlin,2023-08-24,Enterprise,3413.2
+C00020,Patricia,Miller,user20@example.com,+1-555-713-9185,GB,Singapore,2020-12-17,Home Office,30013.36
+C00021,Michael,Williams,user21@example.com,+1-555-750-6209,JP,New York,2023-05-31,Enterprise,25575.76
+C00022,Patricia,Wilson,user22@example.com,+1-555-113-4811,US,London,2021-09-24,Corporate,37874.42
+C00023,Barbara,Johnson,user23@example.com,,FR,Sydney,2020-11-06,SMB,1943.44
+C00024,Barbara,Davis,user24@example.com,+1-555-436-3199,DE,New York,2022-12-02,SMB,14458.33
+C00025,James,Brown,user25@example.com,+1-555-439-6615,AU,New York,2023-09-23,Corporate,34829.09
+C00026,Patricia,Taylor,user26@example.com,+1-555-633-6269,CA,New York,2020-05-12,SMB,
+C00027,Patricia,Smith,user27@example.com,+1-555-244-4345,CA,Singapore,2023-01-29,Corporate,3954.32
+C00028,Linda,Jones,user28@example.com,+1-555-302-5012,IN,Sydney,2021-09-12,Home Office,48387.9
+C00029,Patricia,Jones,user29@example.com,+1-555-592-2310,FR,Toronto,2022-08-22,SMB,30489.24
+C00030,Michael,Williams,user30@example.com,+1-555-912-8897,US,Mumbai,2020-06-19,Home Office,7682.3
+C00031,John,Jones,user31@example.com,+1-555-413-8431,DE,Singapore,2022-09-11,Consumer,35757.43
+C00032,Patricia,Williams,user32@example.com,+1-555-104-1210,BR,Paris,2022-10-03,SMB,47017.24
+C00033,Jennifer,Miller,user33@example.com,+1-555-756-2167,IN,London,2022-02-27,Enterprise,38159.4
+C00034,Robert,Garcia,user34@example.com,+1-555-600-7032,US,Mumbai,2021-05-20,Corporate,46077.35
+C00035,Jennifer,Smith,user35@example.com,+1-555-760-3422,DE,Toronto,2021-06-04,Corporate,47591.32
+C00036,John,Smith,user36@example.com,+1-555-194-7297,IN,London,2022-11-27,Corporate,8332.89
+C00037,Michael,Jones,user37@example.com,+1-555-612-9735,IN,Mumbai,2020-07-01,Consumer,38845.72
+C00038,Jennifer,Williams,user38@example.com,+1-555-314-7520,DE,,2020-12-10,SMB,
+C00039,Mary,Miller,user39@example.com,+1-555-770-5724,IN,Paris,2021-01-16,Corporate,9140.12
+C00040,Mary,Davis,user40@example.com,+1-555-317-4041,AU,Toronto,2021-01-27,Home Office,43587.2
+C00041,Linda,Taylor,user41@example.com,+1-555-751-3721,GB,Mumbai,2020-09-12,Home Office,
+C00042,James,Taylor,user42@example.com,+1-555-596-2651,US,New York,2023-09-24,Enterprise,2140.87
+C00043,Patricia,Wilson,user43@example.com,+1-555-484-9520,DE,Tokyo,2021-11-21,Enterprise,18570.72
+C00044,Jennifer,Garcia,user44@example.com,+1-555-469-7528,IN,Paris,2021-11-07,Consumer,
+C00045,Michael,Williams,user45@example.com,,GB,Berlin,2023-12-03,Corporate,30936.67
+C00046,Linda,Wilson,user46@example.com,+1-555-292-1051,FR,,2022-01-07,Consumer,36803.86
+C00047,Linda,Brown,user47@example.com,+1-555-509-2333,FR,Tokyo,2023-09-10,Consumer,14728.46
+C00048,Patricia,Williams,user48@example.com,+1-555-997-9267,US,London,2021-09-09,Enterprise,23366.81
+C00049,Linda,Johnson,user49@example.com,+1-555-653-4946,AU,London,2020-08-04,SMB,1509.63
+C00050,Jennifer,Miller,user50@example.com,+1-555-325-5220,JP,London,2023-09-24,Corporate,31695.73
+C00051,Linda,Johnson,user51@example.com,+1-555-440-4666,SG,Singapore,2020-05-12,Home Office,35886.26
+C00052,Michael,Wilson,user52@example.com,+1-555-547-4823,AU,Berlin,2020-06-28,Consumer,
+C00053,Barbara,Brown,user53@example.com,+1-555-218-7025,CA,Mumbai,2023-03-27,Consumer,29523.49
+C00054,Patricia,Miller,user54@example.com,+1-555-427-6980,CA,Singapore,2023-04-24,Corporate,508.97
+C00055,Linda,Garcia,user55@example.com,+1-555-403-4586,JP,Toronto,2023-05-16,Home Office,33284.27
+C00056,James,Taylor,user56@example.com,+1-555-614-3022,DE,Singapore,2022-09-06,Corporate,35221.82
+C00057,Michael,Smith,user57@example.com,+1-555-441-3501,AU,Sydney,2023-12-05,Consumer,38813.13
+C00058,Linda,Miller,user58@example.com,+1-555-934-3608,US,Paris,2022-05-15,SMB,37897.82
+C00059,Michael,Johnson,user59@example.com,+1-555-389-5626,AU,São Paulo,2022-03-17,Consumer,37625.71
+C00060,Barbara,Smith,user60@example.com,+1-555-826-5981,JP,Singapore,2020-10-08,SMB,14589.52
+C00061,John,Brown,user61@example.com,+1-555-866-4205,US,Singapore,2020-07-27,Corporate,49135.89
+C00062,John,Smith,user62@example.com,,JP,New York,2020-08-28,Enterprise,29689.95
+C00063,John,Miller,user63@example.com,+1-555-221-4946,IN,Singapore,2020-12-19,SMB,49558.64
+C00064,Mary,Davis,user64@example.com,+1-555-765-7260,DE,Tokyo,2022-01-22,Consumer,4177.72
+C00065,Linda,Wilson,user65@example.com,+1-555-700-8856,DE,London,2023-04-29,Corporate,49997.71
+C00066,Michael,Jones,user66@example.com,+1-555-201-6328,GB,São Paulo,2021-01-13,SMB,1036.33
+C00067,William,Wilson,user67@example.com,+1-555-642-9004,GB,Singapore,2023-01-08,Consumer,10412.82
+C00068,Mary,Williams,user68@example.com,+1-555-811-3948,US,Paris,2020-09-08,Consumer,10351.18
+C00069,John,Johnson,user69@example.com,+1-555-971-1573,GB,São Paulo,2021-09-03,Home Office,8621.58
+C00070,James,Brown,user70@example.com,+1-555-631-5807,BR,Singapore,2022-10-01,Home Office,49301.68
+C00071,Jennifer,Taylor,user71@example.com,+1-555-314-2622,US,Sydney,2020-10-17,Home Office,10799.89
+C00072,John,Taylor,user72@example.com,+1-555-705-6882,DE,Singapore,2022-05-14,Consumer,13070.69
+C00073,John,Miller,user73@example.com,+1-555-360-7968,CA,London,2023-07-13,Home Office,34855.31
+C00074,Patricia,Garcia,user74@example.com,+1-555-763-9379,SG,Toronto,2021-10-09,SMB,48202.68
+C00075,Patricia,Johnson,user75@example.com,+1-555-644-2802,BR,Paris,2023-08-04,Consumer,16709.19
+C00076,Robert,Williams,user76@example.com,+1-555-331-5483,US,Sydney,2022-02-14,Consumer,6219.0
+C00077,William,Jones,user77@example.com,+1-555-926-9021,GB,Singapore,2021-07-31,Enterprise,4998.35
+C00078,James,Williams,user78@example.com,+1-555-869-7382,CA,São Paulo,2023-02-03,Enterprise,20162.43
+C00079,Barbara,Williams,user79@example.com,+1-555-803-9414,CA,Toronto,2022-02-14,Enterprise,2690.59
+C00080,Jennifer,Brown,user80@example.com,+1-555-528-8500,CA,Paris,2022-08-17,Enterprise,47633.19
+C00081,William,Brown,user81@example.com,+1-555-978-2424,DE,Paris,2020-07-03,Consumer,
+C00082,Patricia,Johnson,user82@example.com,+1-555-158-2385,DE,Tokyo,2020-01-22,SMB,46625.45
+C00083,John,Davis,user83@example.com,+1-555-801-9722,GB,Singapore,2021-01-24,Consumer,35144.46
+C00084,Jennifer,Brown,user84@example.com,+1-555-777-9652,SG,,2022-07-07,Corporate,44102.43
+C00085,William,Brown,user85@example.com,+1-555-475-3184,BR,New York,2022-05-15,SMB,18695.52
+C00086,Mary,Garcia,user86@example.com,+1-555-355-9832,GB,Tokyo,2021-08-24,Home Office,36914.38
+C00087,Barbara,Miller,user87@example.com,+1-555-412-9446,US,Singapore,2022-09-26,Consumer,30795.74
+C00088,Jennifer,Jones,user88@example.com,+1-555-105-6729,CA,New York,2020-07-26,SMB,4282.95
+C00089,William,Williams,user89@example.com,+1-555-599-1113,CA,Berlin,2021-04-08,SMB,14999.28
+C00090,Michael,Williams,user90@example.com,+1-555-375-2780,JP,Tokyo,2020-11-27,Corporate,21726.31
+C00091,Jennifer,Brown,user91@example.com,+1-555-391-1659,CA,Paris,2020-03-05,Corporate,47421.37
+C00092,Robert,Johnson,user92@example.com,+1-555-663-9119,CA,Mumbai,2022-10-24,SMB,47886.05
+C00093,James,Williams,user93@example.com,+1-555-612-1223,AU,Paris,2022-05-29,Enterprise,21744.71
+C00094,Robert,Jones,user94@example.com,+1-555-879-8027,AU,São Paulo,2021-01-17,Corporate,5795.25
+C00095,Robert,Brown,user95@example.com,+1-555-539-4250,JP,London,2023-12-06,Enterprise,9474.02
+C00096,Barbara,Williams,user96@example.com,+1-555-235-7574,US,Sydney,2020-10-26,SMB,
+C00097,Patricia,Johnson,user97@example.com,+1-555-489-7673,BR,Sydney,2021-03-30,Home Office,3114.42
+C00098,Michael,Smith,user98@example.com,+1-555-375-6956,DE,Mumbai,2021-05-20,Home Office,9128.49
+C00099,James,Smith,user99@example.com,+1-555-429-4473,DE,Singapore,2020-07-25,SMB,47418.99
+C00100,Jennifer,Garcia,user100@example.com,+1-555-199-1223,BR,Toronto,2021-11-09,Home Office,18101.18
+C00101,Barbara,Wilson,user101@example.com,+1-555-343-5521,AU,London,2020-08-05,Corporate,30111.66
+C00102,James,Taylor,user102@example.com,+1-555-770-4120,AU,London,2020-06-02,Enterprise,15108.75
+C00103,Linda,Brown,user103@example.com,+1-555-257-1717,CA,São Paulo,2023-12-28,Home Office,37979.79
+C00104,William,Garcia,user104@example.com,+1-555-559-2923,IN,Mumbai,2022-12-08,Enterprise,8388.41
+C00105,Robert,Williams,user105@example.com,+1-555-679-1996,AU,Mumbai,2022-10-10,Enterprise,48578.34
+C00106,John,Davis,user106@example.com,+1-555-493-7393,IN,Sydney,2021-01-11,Consumer,10929.5
+C00107,James,Wilson,user107@example.com,+1-555-824-9602,DE,Sydney,2021-08-29,Home Office,8596.9
+C00108,James,Wilson,user108@example.com,+1-555-140-3427,DE,Berlin,2020-04-15,Corporate,10538.12
+C00109,Mary,Smith,user109@example.com,+1-555-747-7047,FR,São Paulo,2021-06-24,Corporate,30593.53
+C00110,Jennifer,Smith,user110@example.com,+1-555-110-6824,AU,Berlin,2020-12-27,Home Office,26892.57
+C00111,Barbara,Johnson,user111@example.com,+1-555-804-7258,DE,Singapore,2023-02-02,Corporate,11070.92
+C00112,Robert,Brown,user112@example.com,+1-555-927-7479,CA,Mumbai,2022-01-24,Corporate,4729.87
+C00113,John,Davis,user113@example.com,+1-555-983-3885,AU,Toronto,2023-08-19,Home Office,
+C00114,John,Williams,user114@example.com,+1-555-803-4077,GB,Mumbai,2021-05-17,SMB,48520.75
+C00115,Mary,Wilson,user115@example.com,+1-555-868-1193,SG,Mumbai,2020-02-12,Consumer,38184.12
+C00116,James,Williams,user116@example.com,+1-555-185-5385,CA,Singapore,2020-01-28,Consumer,5361.63
+C00117,Jennifer,Johnson,user117@example.com,+1-555-591-8279,CA,Tokyo,2020-11-12,Corporate,
+C00118,Robert,Wilson,user118@example.com,+1-555-944-1729,GB,London,2022-11-13,SMB,45612.74
+C00119,James,Brown,user119@example.com,+1-555-250-6788,DE,Mumbai,2023-11-07,Consumer,49538.86
+C00120,Patricia,Johnson,user120@example.com,+1-555-388-6854,GB,London,2022-01-08,Consumer,30245.09
+C00121,John,Miller,user121@example.com,+1-555-714-3971,IN,Berlin,2023-07-03,Home Office,5240.93
+C00122,Linda,Garcia,user122@example.com,+1-555-930-2251,US,Toronto,2023-09-05,Corporate,19560.45
+C00123,Linda,Johnson,user123@example.com,+1-555-537-5562,CA,Toronto,2021-01-07,SMB,24735.61
+C00124,Linda,Miller,user124@example.com,+1-555-751-6463,CA,Sydney,2022-02-23,SMB,26960.42
+C00125,Linda,Wilson,user125@example.com,+1-555-335-7301,GB,Mumbai,2022-12-15,Enterprise,40574.04
+C00126,Patricia,Johnson,user126@example.com,+1-555-102-4330,US,Tokyo,2020-09-30,Consumer,
+C00127,Jennifer,Garcia,user127@example.com,+1-555-987-3283,DE,São Paulo,2022-05-12,Corporate,11268.13
+C00128,John,Johnson,user128@example.com,+1-555-820-3344,IN,Mumbai,2022-01-31,Consumer,33154.23
+C00129,Mary,Davis,user129@example.com,+1-555-991-3591,US,Toronto,2020-06-10,Corporate,
+C00130,Barbara,Miller,user130@example.com,+1-555-286-8696,CA,Berlin,2022-08-20,SMB,22226.48
+C00131,James,Jones,user131@example.com,+1-555-161-1526,SG,São Paulo,2020-11-24,Consumer,21209.86
+C00132,Linda,Wilson,user132@example.com,+1-555-364-9222,DE,Mumbai,2020-11-17,Home Office,26098.98
+C00133,John,Brown,user133@example.com,+1-555-157-4586,IN,São Paulo,2023-05-24,Consumer,23448.38
+C00134,Jennifer,Miller,user134@example.com,+1-555-268-1895,FR,Sydney,2021-07-06,Consumer,18166.95
+C00135,Jennifer,Smith,user135@example.com,+1-555-266-9873,GB,Singapore,2020-01-23,Home Office,10126.21
+C00136,James,Brown,user136@example.com,+1-555-683-1735,SG,Tokyo,2020-04-03,Consumer,47178.28
+C00137,James,Garcia,user137@example.com,+1-555-507-9195,AU,Mumbai,2021-12-29,Corporate,4914.12
+C00138,Michael,Wilson,user138@example.com,+1-555-926-3460,US,Mumbai,2022-09-03,Enterprise,1918.54
+C00139,John,Williams,user139@example.com,+1-555-180-2528,AU,Toronto,2020-11-25,Enterprise,36449.6
+C00140,William,Garcia,user140@example.com,+1-555-234-6554,DE,Mumbai,2020-03-22,SMB,49850.62
+C00141,Barbara,Johnson,user141@example.com,+1-555-680-9151,GB,Toronto,2021-09-25,Enterprise,39879.28
+C00142,Mary,Davis,user142@example.com,,FR,Berlin,2020-11-26,Consumer,18198.25
+C00143,Mary,Johnson,user143@example.com,+1-555-890-8548,DE,Berlin,2022-06-24,Corporate,48585.45
+C00144,Linda,Smith,user144@example.com,+1-555-393-7568,IN,Toronto,2022-06-21,Home Office,31250.36
+C00145,Jennifer,Garcia,user145@example.com,,IN,Berlin,2023-10-29,Consumer,32211.15
+C00146,Patricia,Wilson,user146@example.com,,GB,Toronto,2023-03-13,SMB,11191.41
+C00147,Linda,Johnson,user147@example.com,+1-555-579-9767,JP,Toronto,2020-08-09,SMB,10013.58
+C00148,Jennifer,Johnson,user148@example.com,+1-555-718-8967,AU,Tokyo,2020-08-22,Home Office,27276.81
+C00149,Linda,Williams,user149@example.com,+1-555-427-1513,SG,New York,2022-01-10,SMB,10710.37
+C00150,Patricia,Smith,user150@example.com,+1-555-800-7929,DE,Toronto,2020-06-20,Corporate,
+C00151,Michael,Johnson,user151@example.com,+1-555-829-8396,IN,Berlin,2021-01-11,Consumer,
+C00152,Michael,Garcia,user152@example.com,+1-555-404-3695,AU,Mumbai,2022-09-13,SMB,39203.68
+C00153,Michael,Garcia,user153@example.com,+1-555-684-7375,US,Singapore,2021-02-10,Consumer,28945.54
+C00154,John,Garcia,user154@example.com,+1-555-943-6185,US,Tokyo,2020-10-29,SMB,5724.66
+C00155,Michael,Jones,user155@example.com,+1-555-103-8381,CA,Singapore,2020-07-18,Consumer,48952.65
+C00156,Michael,Wilson,user156@example.com,+1-555-715-7185,AU,Sydney,2023-10-23,Enterprise,18544.31
+C00157,Jennifer,Smith,user157@example.com,+1-555-414-9226,GB,Tokyo,2022-04-27,SMB,41417.88
+C00158,Michael,Wilson,user158@example.com,+1-555-443-2857,CA,Paris,2020-12-28,Enterprise,27161.01
+C00159,Michael,Jones,user159@example.com,+1-555-805-8167,DE,London,2020-06-28,Consumer,
+C00160,James,Taylor,user160@example.com,+1-555-206-9133,SG,London,2023-07-21,SMB,40303.24
+C00161,Robert,Miller,user161@example.com,+1-555-895-8448,BR,Sydney,2022-08-19,Consumer,39697.87
+C00162,Linda,Miller,user162@example.com,+1-555-760-7484,US,Sydney,2022-11-05,Home Office,32951.16
+C00163,Robert,Miller,user163@example.com,+1-555-104-7792,US,,2020-11-10,Home Office,25972.21
+C00164,Barbara,Garcia,user164@example.com,+1-555-685-8045,AU,Mumbai,2021-01-29,Enterprise,41436.07
+C00165,Barbara,Miller,user165@example.com,+1-555-751-7396,CA,Paris,2022-11-25,Corporate,5023.92
+C00166,John,Wilson,user166@example.com,+1-555-690-7422,DE,Toronto,2021-10-22,Corporate,
+C00167,James,Miller,user167@example.com,,SG,Singapore,2023-12-20,Enterprise,3984.69
+C00168,Michael,Smith,user168@example.com,+1-555-233-8433,FR,Sydney,2021-08-31,Corporate,12300.46
+C00169,Michael,Jones,user169@example.com,+1-555-381-2359,CA,Singapore,2020-07-30,Consumer,29814.93
+C00170,Mary,Williams,user170@example.com,+1-555-284-2520,GB,Paris,2021-03-01,SMB,39782.3
+C00171,Michael,Johnson,user171@example.com,+1-555-740-2250,AU,Mumbai,2021-10-04,SMB,9031.33
+C00172,James,Williams,user172@example.com,+1-555-746-1515,GB,Paris,2022-09-18,Enterprise,300.48
+C00173,William,Jones,user173@example.com,+1-555-297-1484,BR,,2022-11-14,Corporate,18276.29
+C00174,Patricia,Smith,user174@example.com,+1-555-325-2367,CA,Tokyo,2021-02-12,Consumer,27597.28
+C00175,Robert,Davis,user175@example.com,+1-555-607-8144,BR,Sydney,2021-05-27,Corporate,42309.49
+C00176,Robert,Miller,user176@example.com,+1-555-912-6105,CA,Tokyo,2022-06-06,SMB,37366.61
+C00177,Jennifer,Taylor,user177@example.com,+1-555-492-8033,AU,Paris,2023-07-19,Consumer,44478.01
+C00178,William,Jones,user178@example.com,+1-555-400-9691,FR,London,2021-01-03,Home Office,9336.45
+C00179,Patricia,Johnson,user179@example.com,+1-555-480-7094,CA,London,2020-01-20,Home Office,35854.29
+C00180,Patricia,Davis,user180@example.com,+1-555-429-4811,BR,Berlin,2023-05-17,Corporate,5190.86
+C00181,Robert,Taylor,user181@example.com,+1-555-926-2225,SG,Mumbai,2023-10-29,SMB,16040.06
+C00182,Patricia,Smith,user182@example.com,+1-555-610-1766,DE,London,2022-07-16,Corporate,29579.0
+C00183,Patricia,Taylor,user183@example.com,,US,Singapore,2020-01-10,SMB,42090.06
+C00184,Michael,Smith,user184@example.com,+1-555-640-1640,FR,London,2022-08-20,Consumer,20783.19
+C00185,Robert,Jones,user185@example.com,+1-555-454-7559,GB,Paris,2022-10-08,Enterprise,
+C00186,Robert,Davis,user186@example.com,+1-555-756-2989,FR,London,2020-02-29,Corporate,
+C00187,James,Williams,user187@example.com,+1-555-430-8138,AU,Sydney,2022-01-25,Enterprise,46708.81
+C00188,James,Jones,user188@example.com,+1-555-144-2815,US,London,2021-06-24,Home Office,39591.81
+C00189,Michael,Jones,user189@example.com,+1-555-241-8548,GB,Toronto,2023-04-11,SMB,33428.35
+C00190,William,Wilson,user190@example.com,+1-555-589-9029,DE,Tokyo,2021-04-07,Consumer,14846.9
+C00191,Mary,Garcia,user191@example.com,+1-555-993-4971,AU,London,2022-10-09,Consumer,33541.42
+C00192,Linda,Miller,user192@example.com,+1-555-207-6577,AU,São Paulo,2022-11-18,Home Office,15625.68
+C00193,Linda,Williams,user193@example.com,+1-555-208-3130,AU,Mumbai,2022-07-15,Enterprise,39012.05
+C00194,Patricia,Johnson,user194@example.com,+1-555-268-6032,SG,Toronto,2022-08-02,Consumer,12066.09
+C00195,Linda,Williams,user195@example.com,+1-555-587-9698,JP,London,2023-02-01,Consumer,10642.7
+C00196,Michael,Wilson,user196@example.com,+1-555-441-1870,JP,London,2020-04-10,SMB,21158.29
+C00197,Robert,Brown,user197@example.com,+1-555-708-5520,BR,São Paulo,2022-06-06,Consumer,32334.93
+C00198,Mary,Brown,user198@example.com,+1-555-136-5361,AU,London,2021-07-18,Corporate,34990.64
+C00199,Michael,Miller,user199@example.com,+1-555-325-5395,JP,Sydney,2021-12-12,Home Office,14434.53
+C00200,James,Johnson,user200@example.com,+1-555-817-8811,DE,Sydney,2020-12-14,Home Office,8373.94
+C00201,Jennifer,Davis,user201@example.com,+1-555-113-8775,IN,Toronto,2021-06-24,Consumer,38025.02
+C00202,James,Taylor,user202@example.com,+1-555-585-1016,JP,Tokyo,2020-08-12,Consumer,28384.97
+C00203,Robert,Brown,user203@example.com,+1-555-271-3401,GB,Paris,2022-07-15,SMB,49490.17
+C00204,Robert,Davis,user204@example.com,+1-555-569-1222,FR,Paris,2022-11-26,Enterprise,13533.38
+C00205,William,Smith,user205@example.com,+1-555-520-4608,CA,New York,2021-05-15,Enterprise,48665.86
+C00206,Jennifer,Brown,user206@example.com,+1-555-298-7189,GB,São Paulo,2022-07-09,Enterprise,45520.85
+C00207,Jennifer,Garcia,user207@example.com,+1-555-527-5526,DE,Singapore,2022-12-01,Home Office,6191.92
+C00208,Linda,Taylor,user208@example.com,+1-555-911-6685,DE,New York,2022-10-18,Corporate,7553.88
+C00209,Robert,Taylor,user209@example.com,+1-555-266-5974,JP,Berlin,2020-02-01,SMB,
+C00210,Robert,Taylor,user210@example.com,+1-555-600-6010,US,New York,2020-04-12,Home Office,43942.17
+C00211,William,Wilson,user211@example.com,+1-555-188-5434,CA,Sydney,2022-06-03,Enterprise,14575.56
+C00212,James,Davis,user212@example.com,+1-555-354-7328,IN,London,2021-06-19,Home Office,8706.43
+C00213,Michael,Garcia,user213@example.com,+1-555-242-4268,DE,São Paulo,2021-02-12,Home Office,14901.84
+C00214,Linda,Wilson,user214@example.com,+1-555-901-8158,GB,Tokyo,2023-11-22,Home Office,34273.91
+C00215,Jennifer,Davis,user215@example.com,+1-555-577-7889,IN,São Paulo,2020-02-24,SMB,
+C00216,John,Taylor,user216@example.com,+1-555-905-4975,SG,Toronto,2023-06-25,Enterprise,43896.37
+C00217,James,Miller,user217@example.com,+1-555-786-1097,JP,São Paulo,2022-07-31,Consumer,
+C00218,Robert,Johnson,user218@example.com,+1-555-199-5760,SG,Paris,2020-05-04,Consumer,33736.93
+C00219,James,Brown,user219@example.com,+1-555-675-9115,CA,Toronto,2021-09-08,Home Office,46829.73
+C00220,Linda,Taylor,user220@example.com,+1-555-217-2100,US,London,2022-11-30,Consumer,5225.17
+C00221,James,Wilson,user221@example.com,+1-555-156-2995,DE,Toronto,2021-04-26,Enterprise,30657.36
+C00222,Linda,Taylor,user222@example.com,+1-555-249-1354,CA,Sydney,2020-12-15,Enterprise,27356.72
+C00223,Linda,Davis,user223@example.com,+1-555-783-2638,SG,Berlin,2022-03-12,SMB,5411.43
+C00224,Michael,Miller,user224@example.com,+1-555-390-8488,GB,New York,2023-04-03,Home Office,
+C00225,Barbara,Davis,user225@example.com,,FR,Tokyo,2022-07-27,Home Office,
+C00226,John,Garcia,user226@example.com,+1-555-981-9244,AU,São Paulo,2022-03-10,Enterprise,
+C00227,John,Garcia,user227@example.com,+1-555-676-6558,JP,Toronto,2021-07-24,Home Office,3457.09
+C00228,Linda,Miller,user228@example.com,+1-555-720-3955,SG,São Paulo,2023-09-11,Enterprise,34903.55
+C00229,Barbara,Taylor,user229@example.com,+1-555-732-7615,GB,,2020-11-21,Corporate,
+C00230,Mary,Davis,user230@example.com,+1-555-587-6302,AU,Sydney,2020-08-03,Corporate,19234.97
+C00231,Michael,Johnson,user231@example.com,,DE,London,2022-06-23,Home Office,42041.93
+C00232,John,Garcia,user232@example.com,+1-555-560-7187,CA,Singapore,2023-02-13,Corporate,24580.6
+C00233,Robert,Brown,user233@example.com,+1-555-265-8111,BR,Sydney,2020-06-25,Enterprise,
+C00234,Mary,Brown,user234@example.com,,CA,Paris,2022-04-15,Enterprise,3644.66
+C00235,John,Wilson,user235@example.com,+1-555-952-4399,SG,São Paulo,2021-12-22,Home Office,27956.93
+C00236,John,Johnson,user236@example.com,+1-555-740-7162,GB,Toronto,2022-11-25,Home Office,24960.68
+C00237,James,Taylor,user237@example.com,+1-555-123-4670,DE,Berlin,2022-03-10,Home Office,
+C00238,John,Jones,user238@example.com,,SG,São Paulo,2023-06-05,Enterprise,30951.31
+C00239,William,Johnson,user239@example.com,+1-555-369-1491,US,Berlin,2021-02-14,Home Office,3016.63
+C00240,Patricia,Wilson,user240@example.com,+1-555-437-2021,AU,Singapore,2023-06-03,Consumer,3584.62
+C00241,Michael,Taylor,user241@example.com,+1-555-182-8844,CA,New York,2020-08-01,Consumer,11300.99
+C00242,Jennifer,Miller,user242@example.com,+1-555-900-4731,US,New York,2021-02-05,Enterprise,19000.45
+C00243,James,Wilson,user243@example.com,+1-555-496-7180,CA,Mumbai,2023-01-30,Corporate,5943.73
+C00244,Barbara,Garcia,user244@example.com,+1-555-451-8152,US,London,2023-04-20,Consumer,37386.41
+C00245,William,Taylor,user245@example.com,,US,Sydney,2020-04-26,Consumer,
+C00246,Linda,Williams,user246@example.com,+1-555-421-6728,SG,Sydney,2021-08-21,Corporate,23961.13
+C00247,Mary,Johnson,user247@example.com,,BR,Paris,2021-03-27,SMB,47074.28
+C00248,William,Jones,user248@example.com,+1-555-350-9631,DE,São Paulo,2022-10-28,Consumer,
+C00249,Michael,Taylor,user249@example.com,+1-555-180-4335,CA,São Paulo,2021-04-17,Home Office,10577.94
+C00250,Jennifer,Williams,user250@example.com,,AU,Tokyo,2020-08-21,Consumer,1736.12
+C00251,Robert,Taylor,user251@example.com,+1-555-947-2384,US,Singapore,2022-02-25,SMB,
+C00252,Michael,Miller,user252@example.com,+1-555-329-4370,IN,Mumbai,2022-12-26,Consumer,1613.74
+C00253,Jennifer,Smith,user253@example.com,+1-555-872-6508,DE,Singapore,2021-03-19,Consumer,41470.51
+C00254,Michael,Miller,user254@example.com,+1-555-853-1935,GB,Berlin,2022-12-31,SMB,35975.05
+C00255,William,Jones,user255@example.com,+1-555-490-8656,AU,New York,2021-07-28,Home Office,
+C00256,Patricia,Wilson,user256@example.com,+1-555-684-7465,US,Paris,2021-07-04,Home Office,40522.46
+C00257,Barbara,Smith,user257@example.com,+1-555-682-6259,DE,Tokyo,2022-08-05,Consumer,23348.65
+C00258,Jennifer,Davis,user258@example.com,+1-555-669-4569,IN,London,2021-07-20,Enterprise,47667.0
+C00259,Linda,Williams,user259@example.com,+1-555-905-5524,DE,Toronto,2021-04-10,Corporate,30916.57
+C00260,James,Brown,user260@example.com,+1-555-139-4018,BR,Singapore,2021-10-11,Consumer,11436.22
+C00261,Robert,Jones,user261@example.com,,FR,New York,2023-05-14,Corporate,3920.08
+C00262,Linda,Johnson,user262@example.com,+1-555-342-4343,FR,Mumbai,2020-05-26,SMB,7196.82
+C00263,Jennifer,Taylor,user263@example.com,+1-555-443-7686,FR,Berlin,2023-06-27,Consumer,2278.3
+C00264,John,Taylor,user264@example.com,,SG,Paris,2022-11-12,Enterprise,35656.37
+C00265,Patricia,Miller,user265@example.com,+1-555-133-3458,IN,London,2020-06-07,Corporate,49890.76
+C00266,William,Miller,user266@example.com,+1-555-224-9646,US,São Paulo,2022-12-01,SMB,9791.43
+C00267,Barbara,Jones,user267@example.com,+1-555-436-4982,FR,Paris,2020-08-24,Corporate,47882.55
+C00268,Michael,Garcia,user268@example.com,,BR,Paris,2023-08-31,SMB,22475.95
+C00269,Michael,Brown,user269@example.com,+1-555-946-3052,BR,Mumbai,2023-10-12,Enterprise,30297.01
+C00270,Robert,Garcia,user270@example.com,+1-555-183-7692,IN,Toronto,2023-03-25,SMB,38643.62
+C00271,John,Davis,user271@example.com,,GB,São Paulo,2023-12-27,SMB,6363.58
+C00272,James,Miller,user272@example.com,,CA,Toronto,2022-11-20,Enterprise,45217.81
+C00273,Jennifer,Williams,user273@example.com,+1-555-670-4955,DE,Paris,2023-04-26,Enterprise,49707.0
+C00274,James,Johnson,user274@example.com,+1-555-463-8354,IN,Mumbai,2021-08-15,SMB,36685.48
+C00275,Barbara,Wilson,user275@example.com,,US,Paris,2023-10-12,SMB,21957.42
+C00276,William,Taylor,user276@example.com,+1-555-891-2587,AU,Paris,2020-04-08,Enterprise,26283.42
+C00277,William,Miller,user277@example.com,+1-555-493-6219,CA,New York,2021-03-07,SMB,28778.13
+C00278,Barbara,Garcia,user278@example.com,,DE,Berlin,2021-07-14,SMB,44273.19
+C00279,Robert,Jones,user279@example.com,+1-555-871-2738,AU,Toronto,2020-07-15,Corporate,25459.47
+C00280,John,Smith,user280@example.com,+1-555-140-9844,BR,New York,2022-09-27,Consumer,14127.78
+C00281,Barbara,Miller,user281@example.com,+1-555-633-3067,JP,London,2023-12-17,Consumer,21641.68
+C00282,Robert,Johnson,user282@example.com,+1-555-385-2908,FR,Sydney,2020-06-01,Home Office,16800.09
+C00283,Linda,Wilson,user283@example.com,+1-555-175-6157,US,São Paulo,2021-10-12,Corporate,33073.46
+C00284,James,Smith,user284@example.com,+1-555-700-7163,AU,Berlin,2022-08-20,Corporate,9395.89
+C00285,Linda,Jones,user285@example.com,+1-555-750-2453,BR,Sydney,2020-01-07,SMB,
+C00286,William,Taylor,user286@example.com,+1-555-282-1635,IN,Singapore,2022-02-17,Enterprise,17467.75
+C00287,William,Williams,user287@example.com,+1-555-960-4799,DE,Tokyo,2023-07-14,SMB,27193.5
+C00288,Robert,Johnson,user288@example.com,+1-555-873-5706,IN,Paris,2021-05-21,SMB,23263.56
+C00289,Jennifer,Johnson,user289@example.com,+1-555-507-3098,JP,Tokyo,2023-05-15,SMB,1496.68
+C00290,Robert,Wilson,user290@example.com,+1-555-971-7701,US,Paris,2021-06-19,Home Office,40461.08
+C00291,Michael,Miller,user291@example.com,+1-555-155-5396,JP,Paris,2023-07-27,Consumer,20520.09
+C00292,Barbara,Williams,user292@example.com,+1-555-898-2807,SG,Toronto,2023-05-23,Enterprise,
+C00293,James,Miller,user293@example.com,,FR,São Paulo,2020-05-09,Consumer,18136.78
+C00294,Patricia,Williams,user294@example.com,+1-555-505-4757,DE,Paris,2021-11-09,SMB,36680.05
+C00295,James,Smith,user295@example.com,+1-555-873-9627,GB,Tokyo,2020-03-27,Corporate,1261.01
+C00296,Patricia,Smith,user296@example.com,+1-555-226-7190,IN,Berlin,2020-06-22,Consumer,
+C00297,Michael,Smith,user297@example.com,,BR,Toronto,2020-07-14,Enterprise,9754.49
+C00298,Barbara,Jones,user298@example.com,+1-555-535-9394,US,Tokyo,2021-02-19,Consumer,32819.73
+C00299,Linda,Miller,user299@example.com,+1-555-195-4641,IN,Tokyo,2021-08-05,Enterprise,19151.3
+C00300,Linda,Miller,user300@example.com,+1-555-881-9955,GB,Singapore,2020-02-20,SMB,22381.91
+C00301,Linda,Taylor,user301@example.com,+1-555-418-6446,CA,London,2020-07-14,Enterprise,43248.14
+C00302,Linda,Taylor,user302@example.com,+1-555-244-7605,SG,São Paulo,2023-03-06,Corporate,
+C00303,Linda,Jones,user303@example.com,+1-555-858-6535,CA,,2023-11-12,Enterprise,43577.82
+C00304,Robert,Brown,user304@example.com,+1-555-913-9007,BR,Sydney,2021-10-21,SMB,25745.83
+C00305,Mary,Johnson,user305@example.com,+1-555-179-7155,CA,Toronto,2022-11-30,Consumer,21908.18
+C00306,Mary,Smith,user306@example.com,+1-555-607-3797,BR,São Paulo,2022-05-06,SMB,
+C00307,Mary,Miller,user307@example.com,+1-555-837-5441,BR,Paris,2023-02-28,Corporate,26186.4
+C00308,Patricia,Taylor,user308@example.com,+1-555-480-9509,SG,Tokyo,2021-03-07,Home Office,36020.51
+C00309,John,Williams,user309@example.com,+1-555-949-8763,US,Toronto,2020-11-03,SMB,
+C00310,James,Jones,user310@example.com,+1-555-304-2537,BR,London,2020-05-05,Enterprise,7864.83
+C00311,Jennifer,Wilson,user311@example.com,+1-555-453-1231,AU,Mumbai,2023-04-11,Home Office,38361.09
+C00312,Robert,Wilson,user312@example.com,+1-555-775-4319,GB,London,2021-03-19,Home Office,28204.81
+C00313,John,Wilson,user313@example.com,+1-555-884-7274,FR,Singapore,2023-05-23,Home Office,36876.41
+C00314,Barbara,Davis,user314@example.com,+1-555-102-4798,AU,Singapore,2020-10-27,Corporate,43736.97
+C00315,Jennifer,Johnson,user315@example.com,+1-555-153-3244,BR,Mumbai,2023-09-23,SMB,25043.74
+C00316,Mary,Brown,user316@example.com,+1-555-486-7316,JP,São Paulo,2021-10-11,Enterprise,
+C00317,Barbara,Brown,user317@example.com,+1-555-748-5550,CA,São Paulo,2022-06-23,SMB,12564.43
+C00318,Mary,Wilson,user318@example.com,+1-555-767-6704,CA,,2022-01-18,SMB,17332.28
+C00319,Michael,Brown,user319@example.com,+1-555-997-4129,IN,New York,2021-02-05,SMB,9784.69
+C00320,Barbara,Jones,user320@example.com,+1-555-477-5157,BR,Singapore,2021-07-13,Consumer,32101.62
+C00321,Michael,Smith,user321@example.com,+1-555-821-5145,DE,Singapore,2020-03-03,SMB,31630.39
+C00322,Linda,Williams,user322@example.com,+1-555-995-9938,GB,,2020-02-29,Enterprise,7701.93
+C00323,John,Williams,user323@example.com,,GB,New York,2021-10-05,Consumer,13910.03
+C00324,Patricia,Taylor,user324@example.com,+1-555-440-6185,CA,Singapore,2022-01-20,Enterprise,
+C00325,Michael,Miller,user325@example.com,+1-555-785-2007,GB,São Paulo,2020-10-29,Home Office,
+C00326,Linda,Smith,user326@example.com,+1-555-303-9281,IN,New York,2021-09-29,Home Office,5929.84
+C00327,Linda,Taylor,user327@example.com,+1-555-188-8585,GB,London,2021-01-08,Consumer,29577.87
+C00328,James,Williams,user328@example.com,+1-555-322-7136,JP,Sydney,2021-09-22,Corporate,36918.62
+C00329,Robert,Smith,user329@example.com,+1-555-393-3916,DE,Paris,2022-04-27,Corporate,13676.33
+C00330,Patricia,Williams,user330@example.com,+1-555-365-8202,DE,Paris,2023-03-31,Home Office,32109.2
+C00331,Linda,Williams,user331@example.com,,SG,São Paulo,2023-03-10,Corporate,21720.98
+C00332,Robert,Brown,user332@example.com,+1-555-615-5406,GB,Sydney,2021-06-12,Corporate,1620.83
+C00333,Mary,Wilson,user333@example.com,+1-555-290-8785,CA,Paris,2022-02-01,Enterprise,29440.12
+C00334,James,Garcia,user334@example.com,+1-555-744-6879,US,Tokyo,2021-11-16,Home Office,5055.37
+C00335,Jennifer,Jones,user335@example.com,+1-555-659-4050,US,Singapore,2022-07-23,Enterprise,21776.68
+C00336,Michael,Davis,user336@example.com,+1-555-358-7114,SG,Mumbai,2021-09-06,Consumer,43877.76
+C00337,William,Johnson,user337@example.com,+1-555-892-5413,SG,New York,2020-12-01,Enterprise,15064.11
+C00338,Barbara,Wilson,user338@example.com,+1-555-681-3286,CA,New York,2020-07-04,Home Office,7115.97
+C00339,Jennifer,Davis,user339@example.com,+1-555-571-1013,CA,Toronto,2021-09-09,Home Office,
+C00340,Patricia,Brown,user340@example.com,+1-555-841-5009,CA,Paris,2020-01-11,SMB,5040.68
+C00341,William,Miller,user341@example.com,+1-555-583-7165,JP,London,2022-03-04,Corporate,46766.36
+C00342,Michael,Garcia,user342@example.com,+1-555-939-7956,SG,London,2021-12-11,SMB,48512.77
+C00343,James,Brown,user343@example.com,+1-555-282-4852,FR,São Paulo,2020-01-04,Enterprise,19939.13
+C00344,Mary,Brown,user344@example.com,+1-555-292-1724,AU,London,2021-11-26,SMB,21314.28
+C00345,Robert,Jones,user345@example.com,+1-555-940-8875,US,Mumbai,2021-01-02,Corporate,25891.56
+C00346,Mary,Davis,user346@example.com,+1-555-454-2661,IN,New York,2020-11-25,Home Office,25373.17
+C00347,Linda,Smith,user347@example.com,+1-555-786-7581,IN,Berlin,2022-05-20,Home Office,5842.12
+C00348,Linda,Wilson,user348@example.com,+1-555-584-6489,BR,London,2021-01-01,SMB,19204.42
+C00349,Mary,Williams,user349@example.com,,SG,São Paulo,2023-06-12,SMB,23264.92
+C00350,James,Johnson,user350@example.com,+1-555-571-7014,US,Paris,2021-05-31,SMB,14842.42
+C00351,James,Wilson,user351@example.com,+1-555-400-6847,IN,,2021-10-26,Home Office,29809.16
+C00352,Jennifer,Smith,user352@example.com,+1-555-505-5073,CA,London,2020-09-15,Corporate,21583.47
+C00353,Robert,Garcia,user353@example.com,+1-555-805-4999,BR,New York,2020-06-05,Home Office,7380.18
+C00354,Mary,Miller,user354@example.com,+1-555-842-2290,FR,Berlin,2022-05-15,SMB,
+C00355,Robert,Johnson,user355@example.com,+1-555-543-2907,AU,Berlin,2023-06-14,Enterprise,39696.49
+C00356,James,Garcia,user356@example.com,+1-555-320-8158,DE,Toronto,2021-07-20,Enterprise,30250.9
+C00357,John,Jones,user357@example.com,+1-555-516-4393,US,Toronto,2021-07-16,Home Office,39523.4
+C00358,Jennifer,Johnson,user358@example.com,+1-555-118-6318,AU,Berlin,2023-12-29,Enterprise,29416.31
+C00359,Barbara,Garcia,user359@example.com,+1-555-587-1205,FR,Paris,2022-06-29,Corporate,37141.43
+C00360,Patricia,Wilson,user360@example.com,+1-555-789-7390,DE,Singapore,2020-06-09,SMB,17297.69
+C00361,Patricia,Wilson,user361@example.com,+1-555-398-6166,JP,New York,2020-11-15,Enterprise,31232.04
+C00362,Barbara,Miller,user362@example.com,+1-555-883-1383,DE,Tokyo,2021-04-25,SMB,6628.28
+C00363,Barbara,Johnson,user363@example.com,,AU,London,2023-03-14,Home Office,7997.92
+C00364,Michael,Wilson,user364@example.com,+1-555-869-4567,IN,Berlin,2021-10-16,Home Office,33228.52
+C00365,Jennifer,Wilson,user365@example.com,+1-555-501-4688,IN,Tokyo,2021-08-09,SMB,43673.43
+C00366,Michael,Jones,user366@example.com,,FR,Toronto,2023-10-31,Consumer,32672.56
+C00367,Michael,Miller,user367@example.com,+1-555-129-4673,CA,São Paulo,2020-06-13,Enterprise,20468.32
+C00368,James,Garcia,user368@example.com,+1-555-270-8731,GB,New York,2023-05-16,SMB,43178.74
+C00369,John,Davis,user369@example.com,+1-555-995-4920,CA,Sydney,2021-10-22,Corporate,44727.56
+C00370,Patricia,Taylor,user370@example.com,+1-555-350-8268,AU,Tokyo,2022-10-21,Consumer,41901.88
+C00371,John,Brown,user371@example.com,+1-555-171-1112,US,Mumbai,2022-11-30,SMB,3564.76
+C00372,Michael,Jones,user372@example.com,+1-555-650-2982,SG,São Paulo,2020-02-18,SMB,36315.29
+C00373,Robert,Miller,user373@example.com,+1-555-842-1653,FR,São Paulo,2023-07-12,SMB,6246.64
+C00374,John,Jones,user374@example.com,+1-555-693-2831,CA,Paris,2020-10-17,Corporate,10543.74
+C00375,Mary,Garcia,user375@example.com,+1-555-175-8507,JP,Berlin,2021-12-02,Home Office,16566.53
+C00376,Linda,Jones,user376@example.com,+1-555-708-1585,CA,Berlin,2020-02-23,Corporate,28198.79
+C00377,Robert,Jones,user377@example.com,+1-555-262-5992,JP,Berlin,2020-11-12,Corporate,14652.03
+C00378,Michael,Jones,user378@example.com,+1-555-128-4467,SG,Singapore,2020-01-25,Home Office,25454.15
+C00379,William,Miller,user379@example.com,+1-555-274-6639,CA,São Paulo,2021-10-05,Enterprise,43277.16
+C00380,Linda,Williams,user380@example.com,+1-555-593-3873,JP,New York,2023-10-01,Consumer,15499.95
+C00381,Patricia,Williams,user381@example.com,+1-555-896-2959,AU,Tokyo,2023-03-12,Consumer,42295.01
+C00382,William,Brown,user382@example.com,+1-555-472-1538,IN,Paris,2022-11-05,Consumer,48084.73
+C00383,William,Johnson,user383@example.com,+1-555-157-8317,SG,Sydney,2021-06-08,Corporate,32557.82
+C00384,Patricia,Brown,user384@example.com,+1-555-567-3907,US,Berlin,2023-02-04,Home Office,
+C00385,Patricia,Johnson,user385@example.com,+1-555-235-9561,DE,Sydney,2021-05-14,Enterprise,23890.25
+C00386,Mary,Wilson,user386@example.com,+1-555-152-6224,GB,London,2022-06-24,Consumer,5038.8
+C00387,Barbara,Brown,user387@example.com,+1-555-407-1157,SG,London,2022-06-25,Corporate,31764.88
+C00388,Linda,Smith,user388@example.com,+1-555-516-5435,JP,Paris,2022-11-04,SMB,47574.21
+C00389,Robert,Jones,user389@example.com,+1-555-354-6589,DE,São Paulo,2021-09-24,SMB,37842.78
+C00390,John,Davis,user390@example.com,,BR,Toronto,2021-01-01,Consumer,33665.16
+C00391,Mary,Davis,user391@example.com,+1-555-803-9824,CA,London,2021-04-19,Corporate,15303.92
+C00392,William,Davis,user392@example.com,+1-555-407-4445,SG,Paris,2020-11-16,Corporate,39301.27
+C00393,John,Taylor,user393@example.com,+1-555-433-9461,JP,Mumbai,2021-07-05,Corporate,23625.48
+C00394,Robert,Garcia,user394@example.com,+1-555-441-6798,FR,Mumbai,2023-02-27,SMB,333.34
+C00395,Michael,Smith,user395@example.com,+1-555-462-3292,JP,New York,2023-12-13,Corporate,35847.8
+C00396,Robert,Garcia,user396@example.com,,IN,Paris,2023-02-16,Enterprise,39883.86
+C00397,Barbara,Wilson,user397@example.com,+1-555-380-2750,GB,Paris,2022-09-09,Enterprise,48558.1
+C00398,James,Miller,user398@example.com,+1-555-823-8979,AU,Singapore,2023-04-15,SMB,
+C00399,James,Garcia,user399@example.com,+1-555-478-8178,DE,Toronto,2020-05-31,Home Office,36635.83
+C00400,John,Williams,user400@example.com,+1-555-687-4276,BR,Sydney,2021-11-02,Enterprise,33051.5
+C00401,William,Wilson,user401@example.com,+1-555-806-1358,CA,London,2023-12-03,Home Office,18093.42
+C00402,Linda,Brown,user402@example.com,+1-555-579-4730,JP,Sydney,2023-10-19,Home Office,37395.13
+C00403,James,Williams,user403@example.com,+1-555-520-8001,IN,New York,2022-12-18,Consumer,25637.47
+C00404,James,Taylor,user404@example.com,+1-555-132-9261,FR,Tokyo,2021-08-01,Enterprise,3402.12
+C00405,Mary,Taylor,user405@example.com,,BR,São Paulo,2020-11-20,Enterprise,4432.13
+C00406,Linda,Taylor,user406@example.com,+1-555-295-2197,IN,Tokyo,2022-07-13,Corporate,3697.64
+C00407,Barbara,Garcia,user407@example.com,+1-555-899-8084,US,Berlin,2020-01-14,Enterprise,992.64
+C00408,Patricia,Garcia,user408@example.com,+1-555-365-4651,SG,Paris,2022-12-26,SMB,10056.56
+C00409,Barbara,Garcia,user409@example.com,+1-555-832-3500,AU,Sydney,2021-09-23,Corporate,26694.43
+C00410,James,Williams,user410@example.com,+1-555-170-6365,FR,Sydney,2021-02-17,Home Office,49550.63
+C00411,Patricia,Brown,user411@example.com,+1-555-127-3249,JP,Mumbai,2020-02-22,SMB,42716.7
+C00412,Patricia,Miller,user412@example.com,,JP,Sydney,2022-02-18,Enterprise,4687.95
+C00413,John,Wilson,user413@example.com,+1-555-841-9462,GB,Sydney,2020-09-03,SMB,17951.6
+C00414,Jennifer,Miller,user414@example.com,+1-555-192-9305,FR,São Paulo,2020-08-17,SMB,
+C00415,Michael,Miller,user415@example.com,+1-555-978-2639,FR,Berlin,2020-05-13,SMB,32617.49
+C00416,Patricia,Johnson,user416@example.com,+1-555-929-7384,JP,,2021-07-16,Home Office,
+C00417,Patricia,Williams,user417@example.com,+1-555-231-9497,CA,Tokyo,2020-03-20,Consumer,10530.79
+C00418,Robert,Garcia,user418@example.com,+1-555-943-3580,IN,São Paulo,2020-11-06,Corporate,46251.48
+C00419,John,Smith,user419@example.com,+1-555-413-7613,FR,Berlin,2023-06-27,Home Office,
+C00420,James,Garcia,user420@example.com,,JP,,2020-10-22,SMB,
+C00421,Michael,Taylor,user421@example.com,+1-555-273-3591,GB,,2021-04-01,Consumer,3362.97
+C00422,Linda,Davis,user422@example.com,+1-555-976-9793,JP,Singapore,2023-07-28,Consumer,23500.87
+C00423,Robert,Williams,user423@example.com,+1-555-652-6989,SG,London,2022-09-05,SMB,42605.83
+C00424,Patricia,Williams,user424@example.com,+1-555-232-3336,AU,London,2022-04-07,Home Office,5306.15
+C00425,Patricia,Jones,user425@example.com,+1-555-775-5933,FR,Tokyo,2023-09-30,Enterprise,28879.5
+C00426,Robert,Williams,user426@example.com,+1-555-483-3379,SG,New York,2022-02-27,Consumer,48977.55
+C00427,James,Williams,user427@example.com,+1-555-955-4896,CA,New York,2023-03-17,SMB,17227.89
+C00428,Barbara,Miller,user428@example.com,+1-555-319-8425,SG,Tokyo,2020-08-29,Home Office,25748.82
+C00429,Jennifer,Garcia,user429@example.com,+1-555-290-5182,FR,Tokyo,2023-01-29,SMB,33417.23
+C00430,Jennifer,Wilson,user430@example.com,+1-555-900-6987,IN,São Paulo,2020-09-15,Consumer,22898.8
+C00431,Mary,Johnson,user431@example.com,+1-555-402-3069,FR,Mumbai,2023-02-07,Consumer,48585.4
+C00432,John,Miller,user432@example.com,+1-555-623-4192,CA,Sydney,2020-02-04,Corporate,17729.13
+C00433,Barbara,Williams,user433@example.com,+1-555-643-9602,US,Paris,2023-01-09,Corporate,49858.88
+C00434,John,Garcia,user434@example.com,+1-555-796-3713,SG,Toronto,2023-01-12,Enterprise,10149.7
+C00435,James,Miller,user435@example.com,+1-555-634-7901,JP,Toronto,2021-09-06,Consumer,
+C00436,William,Jones,user436@example.com,+1-555-851-2094,US,Toronto,2020-10-21,SMB,38241.42
+C00437,Patricia,Miller,user437@example.com,+1-555-761-7865,IN,Sydney,2021-12-18,Consumer,47455.05
+C00438,John,Miller,user438@example.com,+1-555-857-3487,AU,Berlin,2021-11-01,Consumer,26054.98
+C00439,William,Johnson,user439@example.com,+1-555-712-8718,AU,Berlin,2020-09-12,Enterprise,22745.65
+C00440,Mary,Garcia,user440@example.com,+1-555-141-7250,DE,Tokyo,2022-05-22,Enterprise,35502.55
+C00441,Linda,Jones,user441@example.com,+1-555-205-2451,SG,Paris,2021-05-09,SMB,48164.06
+C00442,Michael,Smith,user442@example.com,+1-555-985-5590,DE,São Paulo,2021-11-04,SMB,12599.89
+C00443,Jennifer,Johnson,user443@example.com,,JP,Tokyo,2021-03-29,Enterprise,13324.42
+C00444,Linda,Wilson,user444@example.com,+1-555-679-7157,SG,Mumbai,2020-03-27,Enterprise,41918.37
+C00445,Mary,Taylor,user445@example.com,,AU,Singapore,2022-05-13,SMB,2041.25
+C00446,Linda,Davis,user446@example.com,+1-555-635-1610,IN,Mumbai,2023-10-02,Consumer,9077.85
+C00447,Jennifer,Johnson,user447@example.com,+1-555-522-1464,JP,Berlin,2022-01-04,Home Office,48281.15
+C00448,Robert,Davis,user448@example.com,+1-555-432-8507,DE,Toronto,2021-03-04,Enterprise,27386.52
+C00449,Jennifer,Miller,user449@example.com,+1-555-899-3818,JP,Paris,2021-12-21,Enterprise,40267.53
+C00450,Patricia,Garcia,user450@example.com,+1-555-203-2481,IN,Tokyo,2023-08-02,Corporate,10147.35
+C00451,Linda,Garcia,user451@example.com,+1-555-548-6922,CA,Paris,2020-02-02,Consumer,15560.85
+C00452,William,Wilson,user452@example.com,+1-555-673-9818,CA,London,2021-02-10,Consumer,
+C00453,Barbara,Miller,user453@example.com,+1-555-249-6573,BR,Toronto,2022-02-27,Consumer,36827.3
+C00454,Robert,Taylor,user454@example.com,+1-555-184-6305,AU,New York,2021-05-18,Enterprise,49634.23
+C00455,James,Davis,user455@example.com,+1-555-811-4587,AU,Tokyo,2023-08-19,Corporate,14874.82
+C00456,James,Taylor,user456@example.com,+1-555-549-7791,BR,Singapore,2021-01-28,SMB,25952.64
+C00457,Michael,Taylor,user457@example.com,+1-555-496-5284,FR,Berlin,2022-06-02,Home Office,46279.02
+C00458,Patricia,Garcia,user458@example.com,+1-555-178-3203,FR,Sydney,2023-01-07,Enterprise,49051.5
+C00459,William,Davis,user459@example.com,+1-555-207-4732,FR,São Paulo,2021-04-03,SMB,41838.84
+C00460,Linda,Taylor,user460@example.com,+1-555-705-8146,GB,Toronto,2020-02-15,Enterprise,32531.36
+C00461,Jennifer,Davis,user461@example.com,+1-555-251-2044,FR,Berlin,2023-03-12,Home Office,36401.64
+C00462,Barbara,Davis,user462@example.com,+1-555-882-3184,IN,Tokyo,2021-09-26,Enterprise,15267.82
+C00463,Patricia,Taylor,user463@example.com,+1-555-620-7670,CA,Singapore,2021-10-06,Consumer,2695.9
+C00464,Jennifer,Taylor,user464@example.com,+1-555-172-2042,BR,Toronto,2021-02-02,Corporate,38698.02
+C00465,John,Williams,user465@example.com,,JP,Paris,2020-07-01,Consumer,28721.44
+C00466,Michael,Miller,user466@example.com,+1-555-585-3269,FR,Berlin,2021-12-28,Corporate,43959.27
+C00467,Linda,Johnson,user467@example.com,+1-555-511-4286,AU,London,2021-11-26,SMB,26217.17
+C00468,James,Taylor,user468@example.com,,BR,Paris,2020-07-14,Corporate,
+C00469,William,Smith,user469@example.com,,IN,Singapore,2023-02-27,Home Office,47787.8
+C00470,Patricia,Taylor,user470@example.com,+1-555-648-4577,FR,Toronto,2023-05-13,Home Office,44577.27
+C00471,John,Wilson,user471@example.com,+1-555-938-8292,US,São Paulo,2020-09-03,Home Office,5433.36
+C00472,John,Taylor,user472@example.com,+1-555-202-9153,AU,Singapore,2021-11-21,SMB,27421.62
+C00473,Michael,Davis,user473@example.com,+1-555-784-2072,FR,Toronto,2021-05-05,SMB,20244.02
+C00474,Jennifer,Smith,user474@example.com,+1-555-591-2618,BR,Paris,2022-12-15,Enterprise,26619.69
+C00475,Michael,Wilson,user475@example.com,+1-555-389-6248,CA,Sydney,2021-08-22,SMB,18884.49
+C00476,Linda,Smith,user476@example.com,+1-555-429-8931,SG,Tokyo,2021-08-11,Consumer,2129.55
+C00477,Mary,Jones,user477@example.com,+1-555-865-9893,CA,New York,2022-12-30,Consumer,
+C00478,Robert,Miller,user478@example.com,+1-555-650-1859,IN,São Paulo,2020-12-31,Enterprise,34974.2
+C00479,Patricia,Johnson,user479@example.com,+1-555-290-4630,FR,Sydney,2022-10-11,Corporate,30670.2
+C00480,James,Miller,user480@example.com,+1-555-805-2905,DE,,2021-05-07,Home Office,49354.92
+C00481,Patricia,Garcia,user481@example.com,+1-555-511-1733,CA,Sydney,2023-06-27,Home Office,21170.89
+C00482,Barbara,Jones,user482@example.com,+1-555-999-5466,IN,Mumbai,2022-04-27,SMB,45058.74
+C00483,Linda,Jones,user483@example.com,+1-555-741-7479,US,Tokyo,2020-09-20,Corporate,
+C00484,Mary,Johnson,user484@example.com,+1-555-910-9004,GB,Paris,2020-12-08,Home Office,35765.42
+C00485,Michael,Jones,user485@example.com,+1-555-391-5284,GB,Mumbai,2021-02-17,Consumer,24923.46
+C00486,John,Wilson,user486@example.com,+1-555-580-8844,GB,New York,2022-03-05,Corporate,
+C00487,Mary,Brown,user487@example.com,+1-555-479-8177,CA,New York,2023-09-19,Enterprise,9489.02
+C00488,Patricia,Garcia,user488@example.com,,US,Paris,2021-05-28,Corporate,10072.43
+C00489,James,Miller,user489@example.com,+1-555-398-9283,GB,Sydney,2021-11-18,SMB,
+C00490,Linda,Johnson,user490@example.com,+1-555-716-9659,DE,Toronto,2023-01-25,Home Office,
+C00491,Mary,Miller,user491@example.com,+1-555-117-3783,FR,Toronto,2020-07-31,Corporate,
+C00492,James,Taylor,user492@example.com,,IN,London,2021-04-04,Consumer,3742.5
+C00493,Linda,Taylor,user493@example.com,+1-555-389-7336,JP,Sydney,2023-10-30,SMB,17290.06
+C00494,Linda,Davis,user494@example.com,+1-555-256-8441,BR,Sydney,2020-10-22,Home Office,8758.94
+C00495,Michael,Jones,user495@example.com,+1-555-476-1343,IN,Toronto,2020-03-28,SMB,43996.26
+C00496,Patricia,Miller,user496@example.com,+1-555-741-6782,AU,Mumbai,2022-05-05,SMB,22222.45
+C00497,Michael,Davis,user497@example.com,+1-555-433-7535,CA,Sydney,2021-05-18,Corporate,28440.91
+C00498,Barbara,Garcia,user498@example.com,+1-555-661-7688,FR,Sydney,2022-03-15,Corporate,27164.29
+C00499,Linda,Jones,user499@example.com,+1-555-893-7752,US,Paris,2023-02-03,Corporate,46859.24
+C00500,Michael,Williams,user500@example.com,+1-555-124-4382,IN,Toronto,2021-07-13,Enterprise,32079.85

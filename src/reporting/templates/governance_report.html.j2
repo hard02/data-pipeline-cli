@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Data Governance Report — {{ dataset_info.name }}</title>
+    <style>
+        :root {
+            --bg-color: #0f172a;
+            --surface-color: #1e293b;
+            --text-primary: #f8fafc;
+            --text-secondary: #94a3b8;
+            --border-color: #334155;
+            --accent-color: #c084fc;
+            --success-color: #10b981;
+            --danger-color: #ef4444;
+        }
+        body { font-family: 'Inter', sans-serif; background: var(--bg-color); color: var(--text-primary); padding: 2rem; margin: 0; }
+        .container { max-width: 1000px; margin: 0 auto; }
+        .header { margin-bottom: 2rem; border-bottom: 1px solid var(--border-color); padding-bottom: 1rem; }
+        h1 { margin: 0; color: var(--text-primary); }
+        h2 { color: var(--accent-color); margin-top: 2rem; }
+        .card { background: var(--surface-color); border: 1px solid var(--border-color); padding: 1.5rem; border-radius: 8px; margin-bottom: 1rem; }
+        .flex { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 1rem; }
+        .badge { display: inline-block; padding: 0.25rem 0.5rem; border-radius: 4px; font-weight: bold; font-size: 0.8rem; background: rgba(192, 132, 252, 0.2); color: var(--accent-color); }
+        table { width: 100%; border-collapse: collapse; margin-top: 1rem; }
+        td, th { padding: 0.75rem; text-align: left; border-bottom: 1px solid var(--border-color); }
+        .check-pass { color: var(--success-color); font-weight: bold; }
+        .check-fail { color: var(--danger-color); font-weight: bold; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>Data Governance Report</h1>
+            <p style="color: var(--text-secondary);">Dataset: {{ dataset_info.name }} | ID: {{ dataset_info.id }}</p>
+        </div>
+
+        <div class="flex">
+            <div class="card" style="flex: 1;">
+                <h3>Metadata</h3>
+                <table>
+                    <tr><td><strong>Owner</strong></td><td>{{ ownership.owner or "Not Set" }}</td></tr>
+                    <tr><td><strong>Steward</strong></td><td>{{ ownership.steward or "Not Set" }}</td></tr>
+                    <tr><td><strong>Domain</strong></td><td>{{ ownership.domain or "Not Set" }}</td></tr>
+                    <tr><td><strong>Classification</strong></td><td><span class="badge">{{ classification }}</span></td></tr>
+                    <tr><td><strong>Lifecycle</strong></td><td>{{ lifecycle }}</td></tr>
+                </table>
+            </div>
+
+            <div class="card" style="flex: 1;">
+                <h3>Compliance Checklist</h3>
+                <table>
+                    {% for check, passed in compliance.items() %}
+                    {% if check != 'is_compliant' %}
+                    <tr>
+                        <td>{{ check.replace('_', ' ').title() }}</td>
+                        <td>
+                            {% if passed %}
+                                <span class="check-pass">✓ PASS</span>
+                            {% else %}
+                                <span class="check-fail">✗ FAIL</span>
+                            {% endif %}
+                        </td>
+                    </tr>
+                    {% endif %}
+                    {% endfor %}
+                </table>
+                <div style="margin-top: 1rem; text-align: center; font-size: 1.2rem;">
+                    Overall: 
+                    {% if compliance.is_compliant %}
+                        <span class="check-pass">COMPLIANT</span>
+                    {% else %}
+                        <span class="check-fail">NON-COMPLIANT</span>
+                    {% endif %}
+                </div>
+            </div>
+        </div>
+
+        {% if recommendations %}
+        <h2>Required Actions</h2>
+        <div class="card">
+            <ul style="color: var(--danger-color);">
+                {% for rec in recommendations %}
+                <li>{{ rec }}</li>
+                {% endfor %}
+            </ul>
+        </div>
+        {% endif %}
+    </div>
+</body>
+</html>
